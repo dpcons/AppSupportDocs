@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-08-07T12:06:57.7124433+02:00",
+  "aggiornatoIl": "2026-08-10T11:29:23.8649061+02:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -801,43 +801,43 @@
     "tariffe": [
       {
         "tipo": "Biglietto di ingresso",
-        "prezzo": 16.50,
+        "prezzo": 16.5,
         "note": "Valido per l'ingresso a un solo Corso Mascherato, con data definita al momento dell'acquisto.",
         "aPartireDa": true
       },
       {
         "tipo": "Prezzo speciale Giovedì Grasso",
-        "prezzo": 15.00,
+        "prezzo": 15,
         "note": "Biglietto scontato valido per il Corso Mascherato di Giovedì Grasso, il 4 febbraio.",
         "aPartireDa": true
       },
       {
         "tipo": "Supplemento Tribuna",
-        "prezzo": 25.00,
+        "prezzo": 25,
         "note": "Da acquistare insieme o in aggiunta all'ingresso al Corso Mascherato: dà diritto a un posto riservato in tribuna.",
         "aPartireDa": true
       },
       {
         "tipo": "Biglietto Open",
-        "prezzo": 25.00,
+        "prezzo": 25,
         "note": "Valido per l'ingresso a un singolo Corso Mascherato a scelta, senza specificare la data al momento dell'acquisto.",
         "aPartireDa": false
       },
       {
         "tipo": "Pacchetto GOLD",
-        "prezzo": 70.00,
+        "prezzo": 70,
         "note": "Ingresso al Corso Mascherato, posto numerato in Tribuna centrale (Piazza Mazzini) e accesso Salta la fila.",
         "aPartireDa": true
       },
       {
         "tipo": "Comitive",
-        "prezzo": 14.50,
+        "prezzo": 14.5,
         "note": "Il gruppo deve essere composto da almeno 25 persone e il biglietto dà diritto a un ingresso aggiuntivo gratuito. Valido per un singolo Corso Mascherato con data prefissata.",
         "aPartireDa": true
       },
       {
         "tipo": "Forze dell'ordine",
-        "prezzo": 16.50,
+        "prezzo": 16.5,
         "note": "Acquistabile solo il giorno della sfilata presso la biglietteria della Cittadella e le biglietterie agli ingressi del circuito, presentando il tesserino.",
         "aPartireDa": false
       },
