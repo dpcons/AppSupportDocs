@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-08-11T16:00:54.5944053+02:00",
+  "aggiornatoIl": "2026-08-12T06:00:42.8847044+02:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -671,14 +671,6 @@
     }
   ],
   "eventi": [
-    {
-      "titolo": "La Notte dei Bozzetti 2027",
-      "categoria": "AppuntamentoCulturale",
-      "descrizione": "Lunedì 10 agosto, come da tradizione, la Cittadella del Carnevale ospiterà la Notte dei Bozzetti, l’atteso evento dedicato alla presentazione dei progetti delle opere allegoriche che sfileranno al Carnevale di Viareggio 2027. La notte delle stelle cadenti diventa così anche la notte delle idee: gli artisti della cartapesta saranno i protagonisti di uno show che svelerà al pubblico le visioni e i temi della prossima edizione del Carnevale attraverso una presentazione spettacolare fatta di coreografie, costumi, musica e proiezioni.\n\nIngresso libero",
-      "inizio": "2026-08-10T21:00:00+02:00",
-      "luogo": "Cittadella del Carnevale di Viareggio",
-      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/03/LA-NOTTE-DEI-BOZZETTI-3-rivista-2026-e1773657922712.jpg"
-    },
     {
       "titolo": "1° Corso Mascherato di Apertura",
       "categoria": "CorsoMascherato",
