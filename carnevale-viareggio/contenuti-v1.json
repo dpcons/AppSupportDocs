@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-08-12T06:00:42.8847044+02:00",
+  "aggiornatoIl": "2026-08-24T09:48:04.229478+02:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -845,5 +845,1596 @@
     ],
     "comeAcquistare": "Per assistere alle sfilate dei carri allegorici sul Lungomare è necessario acquistare il biglietto di ingresso. I biglietti possono essere acquistati online oppure presso i punti fisici agli ingressi della manifestazione nei giorni dei Corsi Mascherati. I biglietti del Carnevale non sono nominativi.\n\nHanno accesso gratuito i bambini fino a 1,20 metri di altezza.\n\nLa Fondazione Carnevale ha comunicato che il regolamento di accesso delle persone con disabilità al Carnevale 2027 è in fase di elaborazione.\n\nInfo e contatti biglietteria: +39 0584 580 740 - +39 0584 580 741, biglietteria@ilcarnevale.com",
     "sitoBiglietteria": "https://viareggio.ilcarnevale.com/biglietti/"
-  }
+  },
+  "pagine": [
+    {
+      "id": "musei",
+      "titolo": "I musei",
+      "url": "https://viareggio.ilcarnevale.com/carnevale-cittadella/musei/",
+      "sezioni": [
+        {
+          "titolo": "",
+          "paragrafi": [
+            "La Cittadella ospita il Museo del Carnevale costituito dall’esposizione permanente, dedicata alla storia e alle tradizioni del Carnevale di Viareggio, e dall’Espace Gilbert, che invece raccoglie le esposizioni temporanee dedicate alla cartapesta.",
+            "La Galleria d’Arte Moderna e Contemporanea “Lorenzo Viani” di Viareggio, a Palazzo delle Muse, accoglie la Collezione Carnevalotto di proprietà della Fondazione Carnevale."
+          ]
+        },
+        {
+          "titolo": "Museo del Carnevale, Viareggio",
+          "paragrafi": [
+            "Un viaggio attraverso la storia del Carnevale di Viareggio, guidati da immagini e opere. Una timeline che parte dal 1873 e che arriva fino al 2001, anno di inaugurazione della Cittadella del Carnevale, oggi simbolo della creatività, della cultura e della storia. E’ il percorso che permette di fare il Museo del Carnevale, attraverso immagini che documentano l’evoluzione artistica dell’evento, i luoghi della città in cui il Carnevale è nato e cresciuto ed il lavoro degli artisti."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/LORENZO-MONTANELLI-MUSEO-CARNEVALE-VIAREGGIO-22.11.23-14-e1731575987676.jpg"
+        },
+        {
+          "titolo": "Espace Gilbert",
+          "paragrafi": [
+            "Il Carnevale è per eccellenza il mondo dell’effimero, la vita delle grandi costruzioni allegoriche dura il tempo delle sfilate sul Lungomare. Ma grazie a questo spazio espositivo nell’Hangar 16 è possibile prolungarla oltre i Corsi Mascherati. L’Espace Gilbert, che fa parte del percorso espositivo del Museo del Carnevale, raccoglie una selezione di opere in cartapesta."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/LORENZO-MONTANELLI-MUSEO-CITTADELLA-CARNEVALE-25.10.23-22.jpg"
+        },
+        {
+          "titolo": "Collezione Carnevalotto",
+          "paragrafi": [
+            "Carnevale e arte, un legame che fa parte del patrimonio storico, artistico e culturale Carnevale di Viareggio. Proprio questo binomio è al centro della Collezione Carnevalotto.",
+            "La Collezione Carnevalotto è visitabile in uno spazio espositivo permanente riservato alla Galleria d’Arte Moderna e Contemporanea Viani. Raccoglie ventotto opere del Premio Carnevalotto, realizzate da diversi artisti e ispirate al Carnevale di Viareggio."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/carnevalotto-spazio-espositivo-permanente-gamc-2-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cittadella",
+      "titolo": "La Cittadella del Carnevale",
+      "url": "https://viareggio.ilcarnevale.com/carnevale-cittadella/cittadella/",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/cittadella-del-carnevale-di-viareggio-159-e1731581670500.jpg",
+      "sezioni": [
+        {
+          "titolo": "La Cittadella del Carnevale",
+          "paragrafi": [
+            "La Cittadella del Carnevale di Viareggio, inaugurata il 15 dicembre 2001, è il più grande ed importante parco tematico dedicato alla creatività. Non esistono, per dimensioni, spazi, servizi, altri grandi poli incentrati sull’arte del Carnevale.",
+            "“I laboratori dei carri trasformano il parco urbano in un “parco animato” da carnevalesche presenze e legato ad un’attività artigianale ed artistica di grande importanza e originalità. La città del carnevale si anima e si caratterizza quindi come struttura di grande valore scenografico”",
+            "Francesco Tomassi progettista della Cittadella del Carnevale di Viareggio"
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/cittadella-del-carnevale-di-viareggio-159-e1731581670500.jpg"
+        },
+        {
+          "titolo": "Cosa si trova in Cittadella?",
+          "paragrafi": [
+            "In Cittadella troviamo: gli hangar laboratori in cui lavorano tutto l’anno gli artisti idella cartapesta, il Museo del Carnevale, una grande tenda da circo permanente, i laboratori didattici della cartapesta, la Carnival Lab Adacemy una caffetteria bistrot e gli uffici della Fondazione Carnevale.",
+            "L’insieme dei 16 capannoni e degli altri edifici è disposto intorno ad una piazza ellittica, intitolata a Burlamacco. I portoni degli hangar sono stati dipinti con le riproduzioni a grandi dimensioni di alcuni significativi manifesti della storia del Carnevale di Viareggio.",
+            "L’accesso alla piazza della Cittadella è libero e gratuito. Per visitare gli spazi museali e partecipare alle attività didattiche nei laboratori è necessario acquistare il biglietto."
+          ]
+        },
+        {
+          "titolo": "La storia delle officine del Carnevale",
+          "paragrafi": [
+            "Fino al dopoguerra i carri nascevano in vari luoghi della città: vicino ai cantieri della Darsena, in spazi privati, garage, cortili. Nel 1948 vennero costruiti i capannoni di via Cairoli, distrutti in un terribile incendio nell’estate del 1960. In pochi mesi furono realizzati gli hangar di via Marco Polo, dentri i quali sono nati i carri allegorici del Carnevale dal 1961 al 2001.",
+            "Il 26 settembre 2001 le costruzioni furono trasferite nell’attuale Cittadella."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/1999-hangar-marco-polo.jpeg"
+        },
+        {
+          "titolo": "Bistrot della Cittadella",
+          "paragrafi": [
+            "Alla Cittadella è aperto il Bistrot.",
+            "Per informazioni e prenotazioni",
+            "contattare il numero: +39 328 6554777",
+            "o l’indirizzo e-mail: bistrotcittadella@gmail.com"
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/IMG_0226.jpg"
+        }
+      ],
+      "galleria": [
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/CSP0867.webp",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/AAA_0326-scaled.webp",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/CSP0097.webp",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/cittadella-del-carnevale-di-viareggio-195.webp",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/CSP0914.webp",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/cittadella-del-carnevale-di-viareggio-182.webp",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/CSP0874.webp",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/CSP0015.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/cittadella-del-carnevale-di-viareggio-158.webp",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/cittadella-del-carnevale-di-viareggio-179.webp",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/IMG_2837.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/IMG_0226.jpg"
+      ]
+    },
+    {
+      "id": "archivio-storico",
+      "titolo": "Archivio Storico",
+      "url": "https://viareggio.ilcarnevale.com/carnevale-cittadella/archivio-storico/",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/IMG_7544.jpg",
+      "sezioni": [
+        {
+          "titolo": "Archivio Storico",
+          "paragrafi": [
+            "La storia del Carnevale di Viareggio è raccolta, in Cittadella, non solo nel Museo dedicato, ma anche nell’Archivio storico, un luogo unico in cui sono conservati e custoditi preziosi documenti, testimoni diretti della tradizione."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/IMG_7544.jpg"
+        }
+      ],
+      "galleria": [
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/3img347-002-scaled.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/6img371-scaled.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/4img349-scaled.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/5img351-scaled.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9522-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9526-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9530-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9535-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9547-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9552-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9559-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9563-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9568-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9572-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9587-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9592-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9597-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9598-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9606-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9608-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9613-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9618-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9620-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9622-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9626-copia.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC9628-copia.jpg"
+      ]
+    },
+    {
+      "id": "carnival-lab-academy",
+      "titolo": "Carnival Lab Academy",
+      "url": "https://viareggio.ilcarnevale.com/carnevale-cittadella/carnival-lab-academy/",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/carnival-lab.png",
+      "sezioni": [
+        {
+          "titolo": "Carnival Lab Academy",
+          "paragrafi": [
+            "Inaugurata ufficialmente l’8 novembre 2018, la Carnival Lab Academy dà forma e sostanza ad uno dei tanti sogni del mondo del Carnevale di Viareggio: quello di valorizzare e tramandare le virtù tecnico/artistiche dei maestri e farle conoscere a tutti coloro che forse non immaginano quanto amore, arte, passione, creatività e sapienza mettono in moto, ogni anno, gli ingranaggi della “fabbrica del carnevale”, uno spettacolo tanto maestoso e rinomato quanto complesso e variegato.",
+            "Oggi, la tradizione si vuole spingere oltre, con lo sguardo saggio di chi sa che tutto il patrimonio di “mestieri e di saperi” del Carnevale deve essere valorizzato e trasmesso ai giovani."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/carnival-lab.png"
+        },
+        {
+          "titolo": "Un obiettivo formativo con uno sguardo al futuro",
+          "paragrafi": [
+            "La CLA è il luogo dove si impara e dove si insegna cosa il Carnevale potrà diventare per le prossime generazioni.",
+            "L’Academy è dunque un laboratorio di idee, un luogo di incontro dove la formazione di eccellenza spazierà dal marketing management alla robotica, dall’alto artigianato al design, dal team building alla gestione dei grandi eventi.",
+            "Questo progetto non nasconde l’ambizione di dimostrare che a Viareggio non manca il desiderio di creare un nuovo format di spettacolo capace di accogliere e portare nel mondo, tutto l’anno, l’antico ma rinnovato “spirito del Carnevale”."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/2WhatsApp-Image-2023-12-18-at-17.46.502.jpeg"
+        },
+        {
+          "titolo": "Cosa si fa all’Academy?",
+          "paragrafi": [
+            "In questo spazio si organizzano diverse attività formative e di dialogo come:",
+            "corsi di formazione (a pagamento e finanziati),",
+            "eventi di networking e di diffusione delle conoscenze dei mestieri del carnevale (con istituzioni e mondo dell’entertainment),",
+            "momenti di incontro e dialogo con scuole o Università",
+            "Progetti conclusi",
+            "2019 Progetto Polimnia, percorso formativo per Addetto alla realizzazione di Macchine festive/Carri del Carnevale, finanziato dalla Regione Toscana.",
+            "2023 Progetto Res.T.Art, percorso formativo con attività finalizzate all’acquisizione del certificato delle competenze relativo alla Lavorazione della cartapesta e Lavorazioni di assemblaggio di parti meccaniche, attraverso processi di saldatura, finanziato dalla Regione Toscana.",
+            "2023 Corso principianti di Face Painting, percorso finalizzato all’acquisizione delle competenze primarie per svolgere attività di face painting.",
+            "2024 Campus 3 Giorni con il Maestro, 1° campus diretto da Carlo Lombardi per bambini, 3 mattine di divertimento, tra foto, video e laboratorio di cartapesta.",
+            "Workshop creativo, con Marzia Etna e Marella Sampieri, corso dedicato all’insegnamento della lavorazione della cartapesta e alla creazione di maschere veneziane.",
+            "2024 Workshop AlterEgo, con Matteo Raciti, in collaborazione con l’associazione Hart, 2 giornate dedicate alla creazione di un “altro da sé”, con l’utilizzo di carta, cartone e nastro adesivo, reinventando la classica tecnica della cartapesta. Al termine, presso l’Espace Gilbert, un racconto fotografico dell’evento.",
+            "2024 FacePainting, tema Halloween, primi passi per imparare a realizzare trucchi horror, maschere, ferite e bruciature."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/3WhatsApp-Image-2023-12-18-at-17.46.501.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "tradizione",
+      "titolo": "Tradizioni del Carnevale",
+      "url": "https://viareggio.ilcarnevale.com/carnevale-cittadella/tradizione/",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC00886.jpg",
+      "sezioni": [
+        {
+          "titolo": "Tradizioni del Carnevale",
+          "paragrafi": [
+            "L’anima del Carnevale di Viareggio sono le mastodontiche opere allegoriche in cartapesta, materiale con cui gli artisti di Viareggio danno vita a carri allegorici straordinari. Questi giganti sfidano le leggi della fisica con la loro grandezza e i loro stupefacenti movimenti. L’arte della cartapesta, perfezionata nella tecnica della carta a calco nel 1925, è una lavorazione espressiva incredibilmente versatile che celebra la creatività e il riutilizzo di materiali."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/DSC00886.jpg"
+        },
+        {
+          "titolo": "I giganti del Carnevale",
+          "paragrafi": [
+            "Grazie alla cartapesta i costruttori viareggini possono realizzare veri e propri teatri viaggianti. Alti oltre 20 metri, larghi 12, i carri allegorici sono creati per stupire e coinvolgere il pubblico durante lo spettacolo dei Corsi Mascherati. L’impatto scenografico, l’attenzione nella modellatura e nella colorazione, la musica, il brio dei figuranti a bordo, la cura delle coreografie e dei loro costumi, uniti alla spettacolarità dei movimenti, che sfidano le leggi della fisica, rendono queste costruzioni spettacolari e uniche al mondo.",
+            "A realizzare le festose macchine di cartapesta sono i maestri costruttori viareggini: 21 ditte artigiane, con centinaia di persone al lavoro. Ogni anno, alla fine delle sfilate, una giuria stila la classifica. Il luogo magico, teatro di questa creatività, è la Cittadella dove gli artigiani-artisti del Carnevale lavorano tutto l’anno per creare i grandi carri allegorici che sfilano sui Viali a Mare di Viareggio.",
+            "Albo d’Oro",
+            "Ogni edizione del Carnevale di Viareggio termina con la proclamazione dei vincitori. Un momento molto atteso e partecipato perchè vengono letti tutti i verdetti della Giuria sulle opere allegoriche nelle quattro categorie di concorso: carri di prima categoria, carri di seconda categoria, mascherate in gruppo e maschere isolate. Ogni triennio la somma dei punteggi dai verdetti stabilisce promozione e retrocessione tra le categorie. Oltre ai verdetti sono comunicati anche i Premi Speciali.",
+            "Albo d’Oro dei vincitori (1882/2026)",
+            "Albo d’Oro Premi Speciali agli artisti del Carnevale (1999/2026)",
+            "La musica del Carnevale",
+            "I grandi carri allegorici si muovo a ritmo di musica. Spesso nella storia sono stati accompagnati da canzoni composte proprio per raccontare il loro tema satirico allegorico. Ma oltre a questi brani, ogni edizione del Carnevale di Viareggio, dal 1921, ha una canzone “ufficiale”, scelta da un concorso oppure commissionata direttamente.",
+            "Albo d’Oro delle canzoni ufficiali"
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/A9_06874.jpg"
+        },
+        {
+          "titolo": "L’arte della cartapesta come forma espressiva",
+          "paragrafi": [
+            "Questa tecnica artigianale, applicata dagli artisti anche in altri settori, come la scenografia, l’arredamento e l’oggettistica, è di facile impiego e può essere usata nelle scuole, dalla materna alle superiori, come linguaggio espressivo. Essa permette l’unione di più tematiche, dall’ideazione dei soggetti alla struttura portante, dalla modellatura in creta alla formatura in gesso, dall’applicazione della carta alla colorazione.",
+            "La tecnica della cartapesta, in una società sempre più indirizzata verso la computerizzazione, valorizza la creatività privilegiando l’operatività manuale e, in particolare, l’utilizzo ed il recupero di un materiale “usa e getta”."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/lavorazione-cartapesta.jpeg"
+        },
+        {
+          "titolo": "Burlamacco e Ondina",
+          "paragrafi": [
+            "Burlamacco, maschera ufficiale del Carnevale di Viareggio, appare per la prima volta sul manifesto del 1931, ed è ideata dall’artista Uberto Bonetti, pittore, grafico e scenografo. Simbolo della manifestazione viareggina, è l’ultima nata tra le tradizionali maschere della Commedia dell’Arte.",
+            "Premi Burlamacco e Ondina d’Oro",
+            "Dal 1998 ogni anno la Fondazione Carnevale assegna i Premi Burlamacco d’Oro e Ondina d’Oro a personalità che si sono particolarmente distinte nel mondo della cultura, dell’arte, dello spettacolo, della ricerca, dello sport, della comunicazione.",
+            "In passato, dal 1958 al 1964, su idea del giornalista, scrittore, compositore e paroliere Aldo Valleroni il Premio Burlamacco d’Oro era stabilito in base ai diritti Siae maturati da una canzone. I premi venivano consegnati, nel corso di serate di Gala, a cantanti, attori, presentatori e direttori d’orchestra.",
+            "1958/1964 Premio Burlamacco d’Oro",
+            "1998/2026 Premio Burlamacco d’Oro e Premio Ondina d’Oro"
+          ]
+        },
+        {
+          "paragrafi": [
+            "Gli scacchi di Arlecchino, il nero mantello del Dottor Balanzone, il pon-pon di Pierrot, il cappello di Rugantino e la gorgiera di Capitan Spaventa scomposti e ricomposti secondo le interpretazioni tipiche del futurismo, sono gli elementi dell’abito di Burlamacco e racchiudono i tratti essenziali e dinamici di una grafica d’avanguardia. Uberto Bonetti creò una sintesi degli elementi più riconoscibili e interessanti delle tradizionali maschere della Commedia dell’Arte, dando vita a un personaggio di immediato successo.",
+            "Il battesimo del Burlamacco avvenne nel 1939 nel corso di una festa a Firenze. Bonetti in quell’occasione regalò al personaggio il suo pseudonimo ‘Burlamacco’. Il nome piacque e si diffuse facilmente per le assonanze colte e popolari che richiamava:",
+            "Buffalmacco, pittore fiorentino del Trecento che nelle novelle di Giovanni Boccaccio si prendeva gioco dei creduloni e si difendeva dalle angherie dei committenti con le sue burle.",
+            "Burlamacca è il nome del canale emissario del lago di Massaciuccoli sulla foce del quale è sorto il porto e poi la città di Viareggio; il corso d’acqua a sua volta prendeva nome dalla nobile famiglia lucchese dei Burlamacchi.",
+            "Ondina, simbolo dell’estate",
+            "La prima apparizione di Burlamacco è sul manifesto del Carnevale 1931. Ritratto mentre giunge dal mare, camminando sui moli paralleli di Viareggio, ha al suo fianco una bagnante, con il nome di Ondina, immagine solare dell’estate da trascorrere sulle spiagge viareggine. Con costume tipico della moda degli anni Trenta è l’emblema della stagione balneare, dell’estate, della Viareggio vacanziera.",
+            "Insieme le due figure sono icone delle due stagioni della città di Viareggio: l’estate e il Carnevale."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/1931-e1731602043612-1024x1005.jpg"
+        },
+        {
+          "titolo": "Uberto Bonetti",
+          "paragrafi": [
+            "Allievo all’Istituto di Belle Arti di Lucca di Lorenzo Viani, Uberto Bonetti (1909-1993) si dedicò principalmente alla grafica e alla pittura, anche se i suoi interessi e le sue collaborazioni si estesero all’architettura, al cinema e alla moda. Nella Versilia frequentata da molte personalità della cultura italiana conobbe Luigi Pirandello, Filippo Tommaso Marinetti, Primo Conti, Krimer, Curzio Malaparte ed anche molti uomini politici, di cui realizzò caricature.",
+            "Collaborò per tutta la vita con il Carnevale e con il Premio letterario Viareggio restando legato a intellettuali come Riccardo Bacchelli, Alberto Moravia, Elsa Morante, Cesare Zavattini, Eugenio Montale e Pier Paolo Pasolini."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/uberto-bonetti.jpeg"
+        },
+        {
+          "titolo": "Manifesti d'autore",
+          "paragrafi": [
+            "Dal 1925 ogni edizione del Carnevale di Viareggio ha un manifesto ufficiale. In più di cento anni la grafica artistica ha raccontato il Carnevale e la sua magia, grazie al prezioso contributo di artisti celebri."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/11/1925-Manifesto-di-Guglielmo-Lippi-Francesconi-e1763134550818.jpg"
+        }
+      ]
+    },
+    {
+      "id": "rivista",
+      "titolo": "Viareggio in Maschera La rivista ufficiale",
+      "url": "https://viareggio.ilcarnevale.com/carnevale-cittadella/viareggio-in-maschera-rivista/",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/03/rivista-2025_resize.jpg",
+      "sezioni": [
+        {
+          "titolo": "Viareggio in Maschera La rivista ufficiale",
+          "paragrafi": [
+            "Dal 1921 Viareggio in Maschera è la rivista del Carnevale di Viareggio. Ogni anno racconta questo evento con immagini e narrazioni, testimonianze storiche e fotografiche. Un tuffo nel mondo del Carnevale a tutto tondo, con dettagli per soddisfare tutte le curiosità.",
+            "Viareggio in Maschera è pubblicata in un numero unico all’anno solo in formato cartaceo. Questo per permettere di godere appieno delle immagini speciali che raccoglie. E’ in vendita online, oppure al bookshop del Museo del Carnevale in Cittadella, o nelle edicole e librerie di Viareggio.",
+            "Per informazioni e acquisti scrivi a: info@ilcarnevale.com"
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/03/rivista-2025_resize.jpg"
+        }
+      ],
+      "galleria": [
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/150.png",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/PSD_02.jpg",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/RZK03_.png",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/Doppia.png",
+        "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/Doppia_2.png"
+      ]
+    },
+    {
+      "id": "attrazioni",
+      "titolo": "Appuntamenti fissi",
+      "url": "https://viareggio.ilcarnevale.com/appuntamenti-fissi/",
+      "sezioni": [
+        {
+          "titolo": "Appuntamenti fissi",
+          "paragrafi": [
+            "Ogni edizione del Carnevale di Viareggio è unica e irripetibile, con opere allegoriche sempre più innovative e creative ed eventi strabilianti. Ogni anno il programma della manifestazione conta su appuntamenti tradizionali che entusiasmano i visitatori."
+          ]
+        },
+        {
+          "titolo": "I Corsi Mascherati",
+          "paragrafi": [
+            "I Corsi Mascherati sono l’evento principale del Carnevale di Viareggio: questo è il momento in cui i carri allegorici, realizzati dagli artisti, sfilano sul lungomare di Viareggio in tutta la loro grandiosità. Ogni edizione ha sei Corsi Mascherati, alcuni diurni altri notturni. Un momento unico per tutti i visitatori, in cui è possibile lasciarsi stupire e coinvolgere da queste enormi opere artistiche."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/810_2732-8.jpg"
+        },
+        {
+          "titolo": "Le feste rionali",
+          "paragrafi": [
+            "Le Feste Rionali sono la parte più popolare del Carnevale di Viareggio. Interi quartieri si animano con feste notturne all’aperto in cui poter ballare liberamente in maschera, ma anche cenare deliziandosi con i piatti tipici della tradizione viareggina (a partire dalle ore 19). Le Feste Rionali si svolgono nei fine settimana dei Corsi Mascherati. Inoltre, per i bambini alcuni Rioni organizzano eventi pomeridiani."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/foto-feste-rionali-in-generale22.webp"
+        },
+        {
+          "paragrafi": [
+            "Il Carnevale è un evento per grandi e piccini. Per questo vengono organizzati alla Cittadella, durante il resto dell’anno, eventi, laboratori e giochi per bambini. In questi spazi, i più piccoli possono entrare in contatto con la storia e la cultura tradizionale del Carnevale, ma anche con la creatività, lasciando spazio all’immaginazione e al lavoro manuale."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/laboratori-per-bambini-d1-768x1024.webp"
+        },
+        {
+          "titolo": "Spettacoli pirotecnici",
+          "paragrafi": [
+            "Straordinari spettacoli pirotecnici arricchiscono il programma del Carnevale di Viareggio, solitamente al termine del primo e dell’ultimo Carro Mascherato dell’edizione. Simbolo dell’antico rogo di Re Carnevale, a Viareggio il fuoco artificiale è diventato un vero e proprio spettacolo, atteso con entusiasmo dal pubblico del Carnevale. Teatro dell’esibizione pirotecnica è l’arenile antistante piazza Mazzini."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/11/CSP_6803-scaled.jpg"
+        },
+        {
+          "titolo": "Veglioni e spettacoli musicali",
+          "paragrafi": [
+            "Le notti del mese dedicato al Carnevale sono animate da appuntamenti unici: spettacoli musicali e concerti, ma anche Veglioni in maschera nelle sale più prestigiose e storiche della città e nei locali da ballo più amati. Spettacoli di teatro dialettale sono proposti dalle compagnie del territorio."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/CSP6489.jpg"
+        },
+        {
+          "titolo": "Viareggio Cup ed eventi sportivi",
+          "paragrafi": [
+            "Carnevale e sport sono un binomio vincente: ogni anno si svolge anche la Viareggio Cup World Football Tournament. Il Torneo di Viareggio è una competizione calcistica internazionale, riservata alle squadre giovanili e organizzata dal Centro Giovani Calciatori.",
+            "La prima edizione si svolge nel 1949 e il nome scelto fu Coppa Carnevale, dal momento che il trofeo in palio riproduceva Burlamacco, la maschera ufficiale di Viareggio.",
+            "Nel corso degli anni la Viareggio Cup, riservata alle formazioni Primavera di alcune squadre italiane e straniere, ha assunto sempre più importanza nel mondo del calcio, anche a livello internazionale. Da alcuni anni viene organizzata anche la Women’s Cup."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/CAR_0247-scaled.jpg"
+        },
+        {
+          "titolo": "Mostre ed attività culturali",
+          "paragrafi": [
+            "Non mancano mostre ed eventi culturali legati al Carnevale, percorsi espositivi a tema allestiti alla Cittadella del Carnevale e nei Palazzi storici della città."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/000038830026.jpg"
+        }
+      ]
+    },
+    {
+      "id": "come-arrivare",
+      "titolo": "Come arrivare",
+      "url": "https://viareggio.ilcarnevale.com/territorio/come-arrivare/",
+      "sezioni": [
+        {
+          "titolo": "",
+          "paragrafi": [
+            "Viareggio è una città situata sulla costa toscana, fra Massa e Livorno. Ben collegata da autostrade, autobus e treni, è facilmente raggiungibile da ogni parte d’Italia e anche dall’estero."
+          ]
+        },
+        {
+          "titolo": "",
+          "paragrafi": [
+            "Arrivare a Viareggio in treno",
+            "La stazione di Viareggio prevede diverse linee Trenitalia, tra cui regionali, Intercity e Frecciabianca. La stazione si trova in piazza Dante ed è molto centrale e comoda per tutte le attrazioni, in particolare i Corsi Mascherati, che si svolgono sulla Passeggiata a Mare. Per raggiungere a piedi l’ingresso ai Corsi Mascherati su piazza Mazzini è sufficiente percorrere in direzione mare via Mazzini. La distanza è di 10 minuti a piedi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viareggio",
+      "titolo": "Cosa fare a Viareggio",
+      "url": "https://viareggio.ilcarnevale.com/territorio/viareggio/",
+      "sezioni": [
+        {
+          "titolo": "",
+          "paragrafi": [
+            "Viareggio, in Toscana, affascina i suoi visitatori con la sua bellezza, la sua cultura e le sue tradizioni, la più celebre è quella del Carnevale. Se stai pianificando la tua prima visita, questa guida ti condurrà attraverso i luoghi più iconici, le delizie culinarie e le attività imperdibili."
+          ]
+        },
+        {
+          "titolo": "La spiaggia",
+          "paragrafi": [
+            "Il cuore di Viareggio è la sua lunga spiaggia di sabbia fina e dorata. Con oltre 10 chilometri di costa, le spiagge viareggine offrono un luogo perfetto dove trascorrere le giornate estive tra sole e mare. Se vuoi visitare la città durante l’estate, approfittane per fare un bagno in mare e rilassarti in spiaggia; troverai anche numerosi stabilimenti balneari che offrono servizi completi, tra cui ombrelloni, lettini, piscine e beach bar. Se, invece, sei a Viareggio durante una stagione più fresca, non perdere l’occasione di fare una passeggiata in riva al mare."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/01-gennaio-stefano-dalle-luche.jpg"
+        },
+        {
+          "titolo": "Storia, cultura e ambiente",
+          "paragrafi": [
+            "Per respirare l‘autentica atmosfera di Viareggio, fai una passeggiata sul Lungomare su cui si affacciano eleganti palazzi in stile liberty. Per chi ama l’arte è consigliato visitare la Galleria d’Arte Moderna e Contemporanea di Palazzo delle Muse che espone una straordinaria collezione di opere dell’artista Lorenzo Viani.",
+            "Villa Argentina è un elegante edificio in stile liberty con decorazioni in ceramica e stucchi che ospita mostre d’arte ed altri eventi. Villa Paolina, costruita nel 1822, fu la residenza di Paolina ed è testimonianza di un concetto squisitamente aristocratico del villeggiare, privilegio di una ristretta cerchia che per nascita, per cultura e interessi è alla ricerca di rifugi esclusivi. Tra i luoghi storici più affascinanti della città di Viareggio è da visitare Villa Borbone. L’elegante scenario della Villa, la Limonaia, il giardino sonoro e il parco si configurano come spazio ideale per momenti speciali, da cene di gala a cerimonie, convegni, meeting aziendali e concerti di musica classica.",
+            "E’ interessante una visita anche al Museo della Marineria “Alberto Gianni” che racconta la storia della marineria di Viareggio e della Toscana in generale.",
+            "Viareggio accoglie due pinete, polmoni verdi nella città, che permettono di fare una passeggiata nella natura, praticare sport o far giocare i bambini. Le due pinete prendono il nome di Pineta di Ponente e di Levante, proprio per la loro collocazione all’interno della città."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/GAMC5111194CA2C5C.jpg"
+        },
+        {
+          "titolo": "I luoghi del Carnevale",
+          "paragrafi": [
+            "Viareggio è celebre per il suo spettacolare Carnevale. Tutto l’anno è possibile scoprire l’arte e la creatività degli artisti del Carnevale visitando la Cittadella e i suoi Musei."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/LORENZO-MONTANELLI-MUSEO-CARNEVALE-VIAREGGIO-22.11.23-4-scaled.jpg"
+        },
+        {
+          "titolo": "La vita notturna e i locali di Viareggio",
+          "paragrafi": [
+            "Quando cala il sole, Viareggio si trasforma in una vivace destinazione notturna. Dalle gelaterie, agli eleganti bar e ristoranti del Lungomare, fino ai locali della movida, ci sono sempre esperienze da vivere. Meritano una visita Lido di Camaiore, Marina di Pietrasanta, e Forte dei Marmi."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/7D381C9E-3615-4F67-A96B-C7701A87E281-scaled.jpg"
+        },
+        {
+          "titolo": "Come muoversi e dove alloggiare",
+          "paragrafi": [
+            "La città è facilmente raggiungibile in treno e auto, con ampie opzioni di parcheggio disponibili. Riguardo all’alloggio, Viareggio offre una vasta gamma di hotel, pensioni e appartamenti vacanze. Scegli un alloggio vicino alle principali attrazioni per godere al massimo del tuo tempo nella città e se vuoi visitarla durante il Carnevale, ricorda di prenotare per tempo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nei-dintorni",
+      "titolo": "5 posti da vedere nei dintorni di Viareggio",
+      "url": "https://viareggio.ilcarnevale.com/territorio/nei-dintorni/",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/04-aprile-ferdinando-rondinelli-scaled.jpg",
+      "sezioni": [
+        {
+          "titolo": "5 posti da vedere nei dintorni di Viareggio",
+          "paragrafi": [
+            "Viareggio è un ottimo punto di partenza per visitare alcune delle città più belle della Toscana. Nei dintorni, infatti, si estende un mondo ricco di storia, arte, paesaggi mozzafiato e tradizioni autentiche della Versilia."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/04-aprile-ferdinando-rondinelli-scaled.jpg"
+        },
+        {
+          "gruppo": "Pisa",
+          "titolo": "Pisa, la Torre e non solo",
+          "paragrafi": [
+            "A soli 20 chilometri da Viareggio si trova Pisa, una tappa imperdibile in un itinerario toscano. Oltre alla celebre Torre Pendente, vale la pena visitare anche Piazza dei Miracoli, con la sua Cattedrale e il Battistero. Ma anche perdersi tra le vie del centro storico rivela scorci affascinanti e autentici, con caffè pittoreschi e botteghe d’artigianato. Il Giardino Scotto e il Lungarno offrono panorami tranquilli sul fiume Arno e una prospettiva diversa dalla vivace piazza."
+          ]
+        },
+        {
+          "gruppo": "Lucca",
+          "titolo": "Lucca: tra mura e atmosfera medievale",
+          "paragrafi": [
+            "Lucca si trova a circa 30 chilometri a est di Viareggio ed è una cittadina dall’atmosfera medievale, circondata da mura storiche. Il consiglio è di noleggiare una bicicletta e percorrere il perimetro delle mura per ottenere una vista panoramica della città e dei suoi dintorni. Il centro storico di Lucca è un labirinto di vicoli ciottolati, piazze affascinanti e chiese storiche, mentre la cattedrale di San Martino e la Torre Guinigi, con i suoi giardini pensili, sono tappe imperdibili. Lucca è anche nota per la sua tradizione musicale e numerosi eventi e festival durante l’anno."
+          ]
+        },
+        {
+          "gruppo": "Cinque Terre",
+          "titolo": "Un salto in Liguria alle Cinque Terre",
+          "paragrafi": [
+            "A meno di un’ora di viaggio in treno da Viareggio si trovano le Cinque Terre, una delle perle della costa ligure. Queste cinque cittadine affacciate sul Mar Ligure – Monterosso, Vernazza, Corniglia, Manarola e Riomaggiore – offrono un’esperienza unica. Collegati da sentieri panoramici, treni e barche, queste città costiere sono famose per le loro case colorate aggrappate alle scogliere e le viste mozzafiato, nonché per il mare limpido della riviera di levante. In zona, si può visitare anche Porto Venere, che non rientra tra le Cinque Terre ma presenta degli scorsi mozzafiato."
+          ]
+        },
+        {
+          "gruppo": "Garfagnana",
+          "titolo": "Garfagnana",
+          "paragrafi": [
+            "Per un’esperienza autentica della Toscana, dirigi lo sguardo verso l’interno e scopri la regione montuosa della Garfagnana. Questa zona offre paesaggi mozzafiato, borghi medievali ben conservati e una tranquillità che sembra sospesa nel tempo. Visita Barga, con la sua cattedrale e affascinanti vicoli, o attraversa il Ponte del Diavolo a Borgo a Mozzano. Le escursioni tra i boschi e le colline offrono panorami spettacolari e un contatto diretto con la natura."
+          ]
+        },
+        {
+          "gruppo": "Versilia",
+          "titolo": "Versilia tra colline, ville e tradizioni",
+          "paragrafi": [
+            "Puoi anche esplorare l’entroterra della Versilia per scoprire una Toscana meno conosciuta ma altrettanto affascinante: fai una passeggiata tra i sentieri panoramici e visita piccoli borghi come Camaiore e Pietrasanta, particolarmente famosa per le sue botteghe d’arte e le numerose opere all’aperto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "titolo": "FAQ",
+      "url": "https://viareggio.ilcarnevale.com/faq/",
+      "sezioni": [
+        {
+          "titolo": "FAQ",
+          "paragrafi": [
+            "Ecco tutte le domande più frequenti che ci vengono poste sul Carnevale di Viareggio!"
+          ]
+        },
+        {
+          "gruppo": "Biglietti",
+          "titolo": "Quanto costa il biglietto per il Carnevale di Viareggio?",
+          "paragrafi": [
+            "Ci sono diverse tipologie di biglietto acquistabili: i prezzi per partecipare ad una sfilata dei carri allegorici partono dai 22 euro, ma vi sono alcuni sconti per ragazzi, per comitive, per specifiche date o esenzioni. Puoi trovare tutte le informazioni e acquistare i tuoi biglietti nella pagina dedicata!"
+          ]
+        },
+        {
+          "gruppo": "Biglietti",
+          "titolo": "Dove comprare biglietti per il Carnevale di Viareggio?",
+          "paragrafi": [
+            "I biglietti per il Carnevale di Viareggio possono essere acquistati nei punti vendita fisici agli ingressi del circuito della manifestazione, alla biglietteria alla Cittadella, oppure online sul sito VivaTicket. Per maggiori informazioni, visita la pagina dedicata ai biglietti."
+          ]
+        },
+        {
+          "gruppo": "Biglietti",
+          "titolo": "Sono disponibili sconti o agevolazioni?",
+          "paragrafi": [
+            "I bambini sotto a 1,20 mt di altezza accedono gratuitamente",
+            "È consentito l’ingresso gratuito alle persone con disabilità uguale o superiore al 67%. All’accompagnatore è riservato un Biglietto scontato di € 15",
+            "per ogni sfilata .",
+            "Esistono sconti per i ragazzi che siano più alti di 1,21 mt e abbiano meno di 14 anni",
+            "Esistono sconti per le comitive di almeno 25 persone"
+          ]
+        },
+        {
+          "gruppo": "Biglietti",
+          "titolo": "Se ho una prenotazione per alloggiare all'interno del circuito devo comunque acquistare un biglietto di ingresso?",
+          "paragrafi": [
+            "Per accedere al circuito delle sfilate è obbligatorio essere muniti di biglietto di ingresso, anche se si è ospiti di alberghi, case vacanza o strutture ospitanti ubicate all’interno del circuito."
+          ]
+        },
+        {
+          "gruppo": "Biglietti",
+          "titolo": "È possibile chiedere il rimborso o la cancellazione del biglietto?",
+          "paragrafi": [
+            "Il rimborso è possibile in caso di annullamento della manifestazione. Il servizio contromarche inizia un’ora dopo la chiusura del circuito e termina con l’inizio del corso mascherato. Lo spettatore che vuole uscire e rientrare dal circuito dovrà recarsi nel punto del servizio contromarche (uno per ogni varco di accesso) esclusivamente al momento dell’uscita. Per rientrare è necessario esibire la contromarca e un titolo di ingresso valido.",
+            "Tutti i dettagli nel nostro Regolamento"
+          ]
+        },
+        {
+          "gruppo": "Accesso al Carnevale",
+          "titolo": "Quando inizia il Carnevale di Viareggio?",
+          "paragrafi": [
+            "L’evento si svolge nel mese di febbraio. Quest’anno (2026) il primo Corso Mascherato si terrà domenica 1 febbraio."
+          ]
+        },
+        {
+          "gruppo": "Accesso al Carnevale",
+          "titolo": "Quando finisce il Carnevale di Viareggio?",
+          "paragrafi": [
+            "L’evento si svolge durante il mese di febbraio. Quest’anno (2026) l’ultimo Corso Mascherato si terrà sabato 21 febbraio."
+          ]
+        },
+        {
+          "gruppo": "Accesso al Carnevale",
+          "titolo": "In quali giornate si svolge il Carnevale di Viareggio?",
+          "paragrafi": [
+            "Le giornate in cui si terranno i Corsi Mascherati nel 2026 sono:",
+            "Domenica 1 febbraio ore 15",
+            "Sabato 7 febbraio ore 17",
+            "Giovedì 12 febbraio (Giovedì Grasso) ore 17",
+            "Domenica 15 febbraio ore 15",
+            "Martedì 17 febbraio (Martedì Grasso) ore 15",
+            "Sabato 21 febbraio ore 17",
+            "Per tutto il periodo del Carnevale sono in programma eventi collaterali: Feste Rionali, spettacoli, veglioni, mostre, appuntamenti culturali, attività per bambini."
+          ]
+        },
+        {
+          "gruppo": "Accesso al Carnevale",
+          "titolo": "Quali sono i punti di accesso alla sfilata?",
+          "paragrafi": [
+            "La sfilata dei carri allegorici si svolge sul Lungomare. Gli ingressi per accedere al circuito si trovano in piazza Mazzini, in via Vespucci, in via Saffi, sul viale Marconi e sul Viale Margherita."
+          ]
+        },
+        {
+          "gruppo": "Accesso al Carnevale",
+          "titolo": "Dove si svolge il Carnevale di Viareggio?",
+          "paragrafi": [
+            "Le sfilate dei carri allegorici si svolgono in un circuito ad anello allestito sul Lungomare, sui viali Marconi e Carducci, nell’area compresa tra le intersezioni tra le vie Colombo e Zanardelli."
+          ]
+        },
+        {
+          "gruppo": "Accesso al Carnevale",
+          "titolo": "Quanto dura la sfilata?",
+          "paragrafi": [
+            "Ogni sfilata dei carri allegorici dura circa tre ore."
+          ]
+        },
+        {
+          "gruppo": "Accesso al Carnevale",
+          "titolo": "Tutte le aree sono accessibili a persone con disabilità motorie?",
+          "paragrafi": [
+            "Le aree del circuito sono accessibili. È allestita una pedana riservata all’altezza di via Saffi."
+          ]
+        },
+        {
+          "gruppo": "Accesso al Carnevale",
+          "titolo": "È consentito l’accesso ad animali da compagnia?",
+          "paragrafi": [
+            "Si è possibile. Ma è sconsigliato per via del volume delle musiche."
+          ]
+        },
+        {
+          "gruppo": "Accesso al Carnevale",
+          "titolo": "Quali mostre sono attualmente aperte al pubblico?",
+          "paragrafi": [
+            "Ogni edizione del Carnevale vede allestite mostre a tema."
+          ]
+        },
+        {
+          "gruppo": "Bambini",
+          "titolo": "È possibile noleggiare costumi o maschere per i bambini?",
+          "paragrafi": [
+            "Per noleggiare costumi di Carnevale ci si può rivolgere ai tanti negozi per bambini."
+          ]
+        },
+        {
+          "gruppo": "Bambini",
+          "titolo": "Posso portare il mio passeggino o la mia carrozzina all'interno dell'area del Carnevale?",
+          "paragrafi": [
+            "Si, è possibile entrare con passeggino o carrozzina all’interno dell’area del Carnevale, ma non è possibile portarli sopra le tribune.",
+            "Chi ha un biglietto tribuna potrà lasciare passeggino o carrozzina nei pressi."
+          ]
+        },
+        {
+          "gruppo": "Bambini",
+          "titolo": "Come posso ottenere assistenza in caso di bambini smarriti o separati dai genitori?",
+          "paragrafi": [
+            "Attraverso le postazioni degli speaker e gli operatori della sicurezza, unitamente alle forze dell’ordine, è possibile dare tempestive comunicazioni"
+          ]
+        },
+        {
+          "gruppo": "Bambini",
+          "titolo": "Sono previste attività per i bambini?",
+          "paragrafi": [
+            "Sono previste alla Cittadella del Carnevale attività di laboratorio della cartapesta e di disegno, durante tutto l’anno."
+          ]
+        },
+        {
+          "gruppo": "Come arrivare",
+          "titolo": "Come raggiungere Viareggio?",
+          "paragrafi": [
+            "Viareggio è una città molto ben collegata, che può essere comodamente raggiunta:",
+            "In treno: la stazione di Viareggio prevede diverse linee Trenitalia, tra cui regionali, Intercity e Frecciabianca;",
+            "In auto: tramite l’autostrada Firenze Pisa Livorno A12/E80 o la SS1 Via Aurelia;",
+            "In autobus: diverse linee di pullman collegano le principali città italiane e le altre cittadine limitrofe con Viareggio.",
+            "Per chi necessitasse di arrivare in aereo, l’aeroporto più vicino è quello di Pisa, città ottimamente collegata con Viareggio."
+          ]
+        },
+        {
+          "gruppo": "Come arrivare",
+          "titolo": "Dove parcheggiare durante il Carnevale?",
+          "paragrafi": [
+            "A Viareggio sono disponibili diversi parcheggi a pagamento:",
+            "Parcheggio in Via Fratti",
+            "Parcheggio Via Nino Bixio",
+            "Parcheggio Stazione Vecchia",
+            "Parcheggio Via Petrarca – stadio dei Pini",
+            "Parcheggio piscina comunale",
+            "Parcheggio Largo Risorgimento",
+            "Via Buonarroti",
+            "Parcheggio in Via Marco Polo",
+            "Terrazza della Repubblica",
+            "In città vi sono poi parcheggi a strisce blu nelle zone del centro e limitrofe. È bene però tenere a mente che la viabilità durante il Carnevale è modificata e che i posteggi a disposizione sono ridotti. È quindi consigliabile, se possibile, spostarsi con i mezzi pubblici o arrivare per tempo."
+          ]
+        },
+        {
+          "gruppo": "Come arrivare",
+          "titolo": "Quanto dista la stazione di Viareggio dal mare?",
+          "paragrafi": [
+            "La stazione di Viareggio dista circa 13 minuti a piedi dal mare, per questo il treno è uno dei mezzi più pratici per raggiungere la città, anche durante il Carnevale."
+          ]
+        },
+        {
+          "gruppo": "Come arrivare",
+          "titolo": "Dove dormire a Viareggio durante il Carnevale?",
+          "paragrafi": [
+            "Viareggio offre diverse soluzioni di alberghi e appartamenti disponibili per affitti brevi: sulle principali piattaforme potrai trovare molte offerte e scegliere quella che preferisci! Attenzione però, durante il Carnevale le stanze e le case tendono ad andare a ruba.",
+            "Eventualmente, puoi scegliere anche di alloggiare in Versilia o in una città limitrofa ben collegata con i mezzi come Pisa o Lucca, ma anche cittadine più piccole."
+          ]
+        },
+        {
+          "gruppo": "Informazioni generali sul Carnevale di Viareggio",
+          "titolo": "Come funziona il Carnevale di Viareggio?",
+          "paragrafi": [
+            "Il Carnevale di Viareggio è un evento storico che ha luogo tradizionalmente nel mese di febbraio e che prevede sei Corsi Mascherati, ovvero le sfilate dei carri allegorici realizzati dagli artisti, ma anche tanti eventi collaterali di vario genere. Leggi di più sulla tradizione del Carnevale!"
+          ]
+        },
+        {
+          "gruppo": "Informazioni generali sul Carnevale di Viareggio",
+          "titolo": "Quando è nato il Carnevale di Viareggio?",
+          "paragrafi": [
+            "Il Carnevale di Viareggio è nato nel 1873, precisamente il 25 febbraio, Martedì Grasso. Già nei primi anni del Novecento prevedeva sfilate di costruzioni allegoriche ed un programma fitto, con già molti dei tratti che lo caratterizzano ancora oggi. Scopri la sua storia!"
+          ]
+        },
+        {
+          "gruppo": "Informazioni generali sul Carnevale di Viareggio",
+          "titolo": "Quanti sono i carri che partecipano alla sfilata?",
+          "paragrafi": [
+            "Ogni anno al Carnevale di Viareggio partecipano opere allegoriche in concorso, divise in quattro categorie: nove carri di prima categoria, quattro carri di seconda categoria, otto mascherate in gruppo (sei sculture alte tre metri legate da una narrazione), otto maschere isolate. Partecipano inoltre costruzioni allegoriche fuori concorso."
+          ]
+        },
+        {
+          "gruppo": "Informazioni generali sul Carnevale di Viareggio",
+          "titolo": "Chi partecipa alle sfilate?",
+          "paragrafi": [
+            "Alle sfilate partecipano costruzioni allegoriche realizzate dagli artisti viareggini, che si cimentano nell’arte della cartapesta. Scopri tutti gli artisti del Carnevale!"
+          ]
+        },
+        {
+          "gruppo": "Informazioni generali sul Carnevale di Viareggio",
+          "titolo": "Chi ha vinto il Carnevale di Viareggio 2025?",
+          "paragrafi": [
+            "Il vincitore dell’edizione 2025 sono stati Carlo e Lorenzo Lombardi con il carro ‘Sic Transit Gloria Mundi’."
+          ]
+        },
+        {
+          "gruppo": "Informazioni generali sul Carnevale di Viareggio",
+          "titolo": "Cosa vince il vincitore del Carnevale di Viareggio?",
+          "paragrafi": [
+            "Oltre al titolo di vincitore e all’inserimento nell’Albo d’Oro della manifestazione, il costruttore che vince ha un premio in denaro. Premi in denaro, proporzionati, anche per i primi, secondi e terzi classificati in queste quattro categorie di concorso."
+          ]
+        },
+        {
+          "gruppo": "Informazioni generali sul Carnevale di Viareggio",
+          "titolo": "Quanti visitatori ha in media l’evento?",
+          "paragrafi": [
+            "Ogni sfilata richiama circa 100.000 spettatori."
+          ]
+        },
+        {
+          "gruppo": "Informazioni generali sul Carnevale di Viareggio",
+          "titolo": "Dove vedere il Carnevale di Viareggio in tv?",
+          "paragrafi": [
+            "Ogni anno la Rai dedica al Carnevale di Viareggio una telecronaca di un’ora in diretta a diffusione nazionale da uno dei Corsi Mascherati. Tutti i principali tg, talk e programmi televisivi realizzano reportage sul Carnevale."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi-siamo",
+      "titolo": "Il Carnevale di Viareggio e la Fondazione",
+      "url": "https://viareggio.ilcarnevale.com/contatti/chi-siamo/",
+      "sezioni": [
+        {
+          "titolo": "",
+          "paragrafi": [
+            "Il Carnevale di Viareggio inizia il giorno di Martedì Grasso del 1873 con un Corso in via Regia, cuore della città. Grazie alla creatività degli artisti e dei suoi organizzatori è cresciuto in popolarità, attirando visitatori da tutto il mondo.",
+            "Il Carnevale è un tributo alla creatività degli artisti che vita a spettacolari carri allegorici, trasformando le sfilate in una vetrina di talento e immaginazione. Incorporando elementi tradizionali con tecniche e tecnologie moderne, il Carnevale di Viareggio è una fusione armoniosa di passato e presente, innovazione e tradizione.",
+            "I carri allegorici sono vere e proprie opere artistiche che offrono uno sguardo unico e satirico sulla società contemporanea, offrendo divertimento ma anche spunti di riflessione.",
+            "Il Carnevale, infine, agisce come catalizzatore per la coesione comunitaria. Annualmente, la comunità si unisce in un’atmosfera festosa, condividendo risate, gioia e creando legami che perdurano oltre la festa stessa."
+          ]
+        },
+        {
+          "titolo": "La Fondazione del Carnevale di Viareggio",
+          "paragrafi": [
+            "La Fondazione Carnevale di Viareggio organizza dal 1987 l’evento. Essa ha il compito di organizzare la manifestazione, portando avanti i valori artistici, storici e culturali della tradizione. La valorizzazione della Cittadella e dei suoi Musei fa parte della sua mission."
+          ]
+        },
+        {
+          "titolo": "La biglietteria del Carnevale",
+          "paragrafi": [
+            "La biglietteria si trova presso la Cittadella del Carnevale in via Santa Maria Goretti 5, 55049 Viareggio (Lucca).",
+            "Contatti della biglietteria",
+            "Telefono: +39 0584 580740",
+            "Prenotazione Gruppi – sfilate carri allegorici: +39 0584 580741",
+            "biglietteria@ilcarnevale.com"
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/CSP_6649-scaled.jpg"
+        },
+        {
+          "titolo": "Uffici e contatti della Fondazione",
+          "paragrafi": [
+            "Gli uffici della Fondazione Carnevale di Viareggio si trovano presso la Cittadella del Carnevale in via Santa Maria Goretti 5, 55049 Viareggio (Lucca).",
+            "Orari degli uffici",
+            "Dal 1° ottobre al 31 maggio",
+            "Dal lunedì al giovedì: 8-13 e 15-18",
+            "Venerdì: 8-13 e 15-17",
+            "Sabato e domenica chiusi",
+            "Dal 1° giugno al 31 agosto",
+            "Dal lunedì al venerdì: 8-15",
+            "Sabato e domenica chiusi",
+            "Contatti della Fondazione",
+            "Telefono +39 0584 5807",
+            "fondazione@ilcarnevale.com",
+            "info@ilcarnevale.com",
+            "carnevalediviareggio@pec.it"
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/CSP1066.jpg"
+        },
+        {
+          "titolo": "La Governance della Fondazione",
+          "paragrafi": [
+            "Presidente della Fondazione Carnevale è Riccardo Maria Monti."
+          ],
+          "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/CSP_5776-scaled.jpg"
+        }
+      ]
+    }
+  ],
+  "classifiche": [
+    {
+      "anno": 2026,
+      "url": "https://viareggio.ilcarnevale.com/classifiche-2026/",
+      "categorie": [
+        {
+          "nome": "Carri di 1° Categoria",
+          "posizioni": [
+            {
+              "posizione": 1,
+              "titolo": "In bocca al lupo",
+              "autore": "Luca Bertozzi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/CSP2857.jpg",
+              "url": "https://www.youtube.com/watch?v=FK-nVSUXU30&t=2s"
+            },
+            {
+              "posizione": 2,
+              "titolo": "I samurai del potere",
+              "autore": "Luigi Bonetti",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/A9_07847.jpg",
+              "url": "https://www.youtube.com/watch?v=wLUsepyjQqA"
+            },
+            {
+              "posizione": 3,
+              "titolo": "La gallina dalle uova d'oro",
+              "autore": "Alessandro Avanzini",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/Carnevale-di-Viareggio_1-corso_01022026_Stefano-Dalle-Luche_STE_7207.jpg",
+              "url": "https://www.youtube.com/watch?v=Kb1wjnRhoR0"
+            },
+            {
+              "posizione": 4,
+              "titolo": "Nel campo dei miracoli",
+              "autore": "Jacopo Allegrucci",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/A9_07939.jpg",
+              "url": "https://www.youtube.com/watch?v=zn0Sk8_1Xpw"
+            },
+            {
+              "posizione": 5,
+              "titolo": "999",
+              "autore": "Carlo e Lorenzo Lombardi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/DSC06205.jpg",
+              "url": "https://www.youtube.com/watch?v=p6czIDQdfXY"
+            },
+            {
+              "posizione": 6,
+              "titolo": "Gran Casino. Rien ne va plus",
+              "autore": "Lebigre e Roger",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/DSC06201.jpg",
+              "url": "https://www.youtube.com/watch?v=2uoCz55f3Bk"
+            },
+            {
+              "posizione": 7,
+              "titolo": "Nemmeno con un fiore",
+              "autore": "Umberto, Stefano e Michele Cinquini",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/A9_07972-e1771948387382.jpg",
+              "url": "https://www.youtube.com/watch?v=ynxTzGGCt8w"
+            },
+            {
+              "posizione": 8,
+              "titolo": "The last hop(e), il cambiamento climatico è una bufala",
+              "autore": "Massimo e Alessandro Breschi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/BIA_9285.jpg",
+              "url": "https://www.youtube.com/watch?v=rE58fiXsDRc"
+            },
+            {
+              "posizione": 9,
+              "titolo": "Io vivo in questo momento",
+              "autore": "Roberto Vannucci",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/DSC06244-e1771947523111.jpg",
+              "url": "https://www.youtube.com/watch?v=QalQuiZ_1GA"
+            }
+          ]
+        },
+        {
+          "nome": "Carri di 2° Categoria",
+          "posizioni": [
+            {
+              "posizione": 1,
+              "titolo": "Native american return",
+              "autore": "Fabrizio e Valentina Galli",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/DSC06294.jpg",
+              "url": "https://www.youtube.com/watch?v=iL8DEQ6H0O4"
+            },
+            {
+              "posizione": 2,
+              "titolo": "Non scendo più",
+              "autore": "Matteo Raciti",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/DSC06267.jpg",
+              "url": "https://www.youtube.com/watch?v=kqt09xcpX6o"
+            },
+            {
+              "posizione": 3,
+              "titolo": "Parità degenere",
+              "autore": "Priscilla Borri",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/DSC06254.jpg",
+              "url": "https://www.youtube.com/watch?v=JecT4PqfK4w"
+            },
+            {
+              "posizione": 4,
+              "titolo": "Carnevale futurista. Omaggio a Depero",
+              "autore": "Luciano Tomei",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/DSC06277.jpg",
+              "url": "https://www.youtube.com/watch?v=SAoz8_CCEtQ"
+            }
+          ]
+        },
+        {
+          "nome": "Mascherate in gruppo",
+          "posizioni": [
+            {
+              "posizione": 1,
+              "titolo": "I semi del tempo",
+              "autore": "Silvano Bianchi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/3V3A7293.jpg",
+              "url": "https://www.youtube.com/watch?v=T1sGO83Woo0"
+            },
+            {
+              "posizione": 2,
+              "titolo": "Io non ho paura",
+              "autore": "Edoardo Ceragioli",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/3V3A7356.jpg",
+              "url": "https://www.youtube.com/watch?v=oeaRwvARqDE"
+            },
+            {
+              "posizione": 3,
+              "titolo": "Le tenebre della mente",
+              "autore": "Michelangelo Francesconi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/3V3A7389.jpg",
+              "url": "https://www.youtube.com/watch?v=16a6MFD19GQ"
+            },
+            {
+              "posizione": 4,
+              "titolo": "Poker face",
+              "autore": "Giacomo Marsili",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/3V3A7333.jpg",
+              "url": "https://www.youtube.com/watch?v=2UrxM7gC6pg"
+            },
+            {
+              "posizione": 5,
+              "titolo": "Dove andremo a finire?",
+              "autore": "Marzia Etna e Matteo Lamanuzzi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/3V3A7425.jpg",
+              "url": "https://www.youtube.com/watch?v=0TBdRXYv2Hw"
+            },
+            {
+              "posizione": 6,
+              "titolo": "I bambini pensano a colori",
+              "autore": "Roberto De Leo e Vania Fornaciari",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/3V3A7395.jpg",
+              "url": "https://www.youtube.com/watch?v=ceJuCxCN4kU"
+            },
+            {
+              "posizione": 7,
+              "titolo": "Cave canem",
+              "autore": "Stefano Di Giusto",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/3V3A7433.jpg",
+              "url": "https://www.youtube.com/watch?v=M2OEdYhvAeE"
+            },
+            {
+              "posizione": 8,
+              "titolo": "Dadaumpa",
+              "autore": "Giampiero Ghiselli, su progetto di Maria Chiara Franceschini",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/3V3A7310.jpg",
+              "url": "https://www.youtube.com/watch?v=c3IHA5eDmdU"
+            }
+          ]
+        },
+        {
+          "nome": "Maschere isolate",
+          "posizioni": [
+            {
+              "posizione": 1,
+              "titolo": "Emozioni. Tutto ciò che ci resta",
+              "autore": "Lorenzo Paoli",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/3V3A7501.jpg",
+              "url": "https://www.youtube.com/watch?v=Aq4zp97AcCg"
+            },
+            {
+              "posizione": 2,
+              "titolo": "Uno, nessuno e centomila",
+              "autore": "Raffaele Morvillo",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/3V3A7539.jpg",
+              "url": "https://www.youtube.com/watch?v=WOXMRFsRAL8"
+            },
+            {
+              "posizione": 3,
+              "titolo": "La dittatura della paura",
+              "autore": "Alessandro Vanni",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/3V3A7545.jpg",
+              "url": "https://www.youtube.com/watch?v=suR-EF0UObc"
+            },
+            {
+              "posizione": 4,
+              "titolo": "Utopia. La città silenziosa",
+              "autore": "Sara Culli",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/3V3A7563.jpg",
+              "url": "https://www.youtube.com/watch?v=29wr7JdhXWo"
+            },
+            {
+              "posizione": 5,
+              "titolo": "Le carnaval des animaux",
+              "autore": "Simona Francesconi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/3V3A7593.jpg",
+              "url": "https://www.youtube.com/watch?v=mf5k4b12tds"
+            },
+            {
+              "posizione": 6,
+              "titolo": "Il fuoco era la cura",
+              "autore": "Alessandro Mattiello",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/3V3A7492.jpg",
+              "url": "https://www.youtube.com/watch?v=MpETerioPS4"
+            },
+            {
+              "posizione": 7,
+              "titolo": "Oltre la tua ombra",
+              "autore": "Andrea Giulio Ciaramitaro",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/3V3A7529.jpg",
+              "url": "https://www.youtube.com/watch?v=T8rkbxcZ5D0"
+            },
+            {
+              "posizione": 8,
+              "titolo": "Avidità",
+              "autore": "Edoardo Spinetti",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/3V3A7478.jpg",
+              "url": "https://www.youtube.com/watch?v=wOkhLGTmIF8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "anno": 2025,
+      "url": "https://viareggio.ilcarnevale.com/classifiche-2025/",
+      "categorie": [
+        {
+          "nome": "Carri di 1° Categoria",
+          "posizioni": [
+            {
+              "posizione": 1,
+              "titolo": "Sic transit gloria mundi",
+              "autore": "Carlo e Lorenzo Lombardi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/03/BIA_2207.jpg",
+              "url": "https://www.youtube.com/watch?v=yiN3QKB1l6c"
+            },
+            {
+              "posizione": 2,
+              "titolo": "Il mostro ha paura",
+              "autore": "Jacopo Allegrucci",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/03/2°-corso-Carnevale-di-Viareggio_16-febbraio-2025_Stefano-Dalle-Luche_STE_1641.jpg",
+              "url": "https://www.youtube.com/watch?v=4twmxsOydms"
+            },
+            {
+              "posizione": 3,
+              "titolo": "Come tu mi vuoi",
+              "autore": "Umberto, Stefano, Michele e Jacopo Cinquini",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/03/SAI_7991.jpg",
+              "url": "https://www.youtube.com/watch?v=j-D3TsBWZro"
+            },
+            {
+              "posizione": 4,
+              "titolo": "Per una sana e robusta Costituzione",
+              "autore": "Alessandro Avanzini",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/03/SAI_7681.jpg",
+              "url": "https://www.youtube.com/watch?v=fvWzL2EG0xM"
+            },
+            {
+              "posizione": 5,
+              "titolo": "(Ex-Aequo 5° Posto) \"La Tempesta",
+              "autore": "Lebigre e Roger",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/03/BIA_2385.jpg",
+              "url": "https://www.youtube.com/watch?v=-8yLvHGFWFQ"
+            },
+            {
+              "posizione": 6,
+              "titolo": "(Ex-Aequo 5° Posto) “Nuova generazione... balliamo sul mondo",
+              "autore": "Roberto Vannucci",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/03/2°-corso-Carnevale-di-Viareggio_16-febbraio-2025_Stefano-Dalle-Luche_STE_1080.jpg",
+              "url": "https://www.youtube.com/watch?v=ar1D1mMJiVY"
+            },
+            {
+              "posizione": 7,
+              "titolo": "Social",
+              "autore": "Massimo e Alessandro Breschi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/03/SDN_6535.jpg",
+              "url": "https://www.youtube.com/watch?v=Uiny6eE-MAE"
+            },
+            {
+              "posizione": 8,
+              "titolo": "La felicità è come una farfalla",
+              "autore": "Luigi Bonetti",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/03/IMG_0630.jpg",
+              "url": "https://www.youtube.com/watch?v=bNpHBwWjikA"
+            },
+            {
+              "posizione": 9,
+              "titolo": "La grande condottiera",
+              "autore": "Luca Bertozzi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/03/2°-corso-Carnevale-di-Viareggio_16-febbraio-2025_Stefano-Dalle-Luche_STE_1690.jpg",
+              "url": "https://www.youtube.com/watch?v=KcdLdbNHF-I"
+            }
+          ]
+        },
+        {
+          "nome": "Carri di 2° Categoria",
+          "posizioni": [
+            {
+              "posizione": 1,
+              "titolo": "E' tardi è tardi è tardi",
+              "autore": "Matteo Raciti",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/03/2°-corso-Carnevale-di-Viareggio_16-febbraio-2025_Stefano-Dalle-Luche_STE_1749.jpg"
+            },
+            {
+              "posizione": 2,
+              "titolo": "Gli ultimi eroi dell'innocenza",
+              "autore": "Fabrizio e Valentina Galli",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/03/BIA_2826.jpg"
+            },
+            {
+              "posizione": 3,
+              "titolo": "What about us: che ne sarà di noi",
+              "autore": "Luciano Tomei e Antonino Croci",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/03/2°-corso-Carnevale-di-Viareggio_16-febbraio-2025_Stefano-Dalle-Luche_STE_1969.jpg"
+            },
+            {
+              "posizione": 4,
+              "titolo": "Dammi un bacino",
+              "autore": "Priscilla Borri",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/03/2°-corso-Carnevale-di-Viareggio_16-febbraio-2025_Stefano-Dalle-Luche_STE_2013.jpg"
+            }
+          ]
+        },
+        {
+          "nome": "Mascherate in gruppo",
+          "posizioni": [
+            {
+              "posizione": 1,
+              "titolo": "Sogna ragazzo sogna",
+              "autore": "Silvano Bianchi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/Bianchi.jpg",
+              "url": "https://www.youtube.com/watch?v=7kyDTj1EKkM"
+            },
+            {
+              "posizione": 2,
+              "titolo": "Come un sogno ad occhi aperti",
+              "autore": "Michelangelo Francesconi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/Francesconi-1.jpg",
+              "url": "https://www.youtube.com/watch?v=rXG4pNE109Y"
+            },
+            {
+              "posizione": 3,
+              "titolo": "L'estrema unzione",
+              "autore": "Edoardo Ceragioli",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/Ceragioli.jpg",
+              "url": "https://www.youtube.com/watch?v=XTgA9-GmW9U"
+            },
+            {
+              "posizione": 4,
+              "titolo": "The Beatles: Yellow Submarine",
+              "autore": "Giacomo Marsili",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/Marsili-1.jpg",
+              "url": "https://www.youtube.com/watch?v=ncfNr-A4d68"
+            },
+            {
+              "posizione": 5,
+              "titolo": "Sulle ali dell'innocenza... plin plin",
+              "autore": "Marzia Etna e Matteo Lamanuzzi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/Etna.jpg",
+              "url": "https://www.youtube.com/watch?v=XRnkEfTTNU4"
+            },
+            {
+              "posizione": 6,
+              "titolo": "L'essenziale è invisibile agli occhi",
+              "autore": "Roberto De Leo e Vania Fornaciari",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/DeLeo.jpg",
+              "url": "https://www.youtube.com/watch?v=D8GhrNHBSbk"
+            },
+            {
+              "posizione": 7,
+              "titolo": "C'è qualcosa che non torna",
+              "autore": "Giampiero Ghiselli",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/Ghiselli.jpg"
+            },
+            {
+              "posizione": 8,
+              "titolo": "Lo scamano",
+              "autore": "Stefano Di Giusto",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/Di-Giusto-1.jpg",
+              "url": "https://www.youtube.com/watch?v=mr_TpZXidqo"
+            }
+          ]
+        },
+        {
+          "nome": "Maschere isolate",
+          "posizioni": [
+            {
+              "posizione": 1,
+              "titolo": "Il sognatempo",
+              "autore": "Sara Culli",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/Culli.jpg"
+            },
+            {
+              "posizione": 2,
+              "titolo": "Cosa stiamo diventando",
+              "autore": "Andrea Giulio Ciaramitaro",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/Ciaramitaro.jpg"
+            },
+            {
+              "posizione": 3,
+              "titolo": "Presto che è tardi",
+              "autore": "Lorenzo Paoli",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/Paoli.jpg"
+            },
+            {
+              "posizione": 4,
+              "titolo": "Love is all you need",
+              "autore": "Alessandro Vanni",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/Vanni.jpg"
+            },
+            {
+              "posizione": 5,
+              "titolo": "(Ex-Aequo 5° Posto) “Il generale Mannaggia",
+              "autore": "Simona Francesconi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/Francesconi.jpg"
+            },
+            {
+              "posizione": 6,
+              "titolo": "(Ex-Aequo 5° Posto) “Morfeo e i sogni nel cassetto",
+              "autore": "Edoardo Spinetti",
+              "immagineUrl": ""
+            },
+            {
+              "posizione": 7,
+              "titolo": "SOS Zoo - Il profumo della libertà",
+              "autore": "Raffaele Morvillo",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/Morvillo.jpg"
+            },
+            {
+              "posizione": 8,
+              "titolo": "Scivolando tra le dita",
+              "autore": "Alessandro Mattiello",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/Mattiello.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "anno": 2024,
+      "url": "https://viareggio.ilcarnevale.com/classifiche-2024/",
+      "categorie": [
+        {
+          "nome": "Carri di 1° Categoria",
+          "posizioni": [
+            {
+              "posizione": 1,
+              "titolo": "Va dove ti porta il cuore",
+              "autore": "Jacopo Allegrucci",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/allegrucci.jpg",
+              "url": "https://www.youtube.com/watch?v=fn0pX9qAh2E"
+            },
+            {
+              "posizione": 2,
+              "titolo": "Ascolta ragazzo…",
+              "autore": "Massimo e Alessandro Breschi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/breschi.jpg",
+              "url": "https://www.youtube.com/watch?v=msjRkpvcbSo"
+            },
+            {
+              "posizione": 3,
+              "titolo": "Bla Bla Bar",
+              "autore": "Umberto, Stefano, Michele e Jacopo Cinquini",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/cinquini-e1707381688801.jpg",
+              "url": "https://www.youtube.com/watch?v=qrrRHkhq1HQ"
+            },
+            {
+              "posizione": 4,
+              "titolo": "Svegl – I.A.! Una storia semifantastica di Intelligenza Alternativa",
+              "autore": "Lebigre e Roger",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/lebigre-e1707381875128.jpg",
+              "url": "https://www.youtube.com/watch?v=PWzW_31LlMQ"
+            },
+            {
+              "posizione": 5,
+              "titolo": "Il profumo delle rose nelle spine",
+              "autore": "Carlo e Lorenzo Lombardi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/lombardi-e1707381783917.jpg",
+              "url": "https://www.youtube.com/watch?v=8T2iVHiFI0Q"
+            },
+            {
+              "posizione": 6,
+              "titolo": "Più denti!!! – The world’s greatest show",
+              "autore": "Luca Bertozzi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/bertozzi.jpg",
+              "url": "https://www.youtube.com/watch?v=nxXYdI28zPc"
+            },
+            {
+              "posizione": 7,
+              "titolo": "Il circo dei sogni",
+              "autore": "Alessandro Avanzini",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/avanzini-e1707381394383.jpg",
+              "url": "https://www.youtube.com/watch?v=5qmcB_qgdio"
+            },
+            {
+              "posizione": 8,
+              "titolo": "E’ tempo di cambiare",
+              "autore": "Roberto Vannucci",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/vannucci.jpg",
+              "url": "https://www.youtube.com/watch?v=-qwBEMLed7s"
+            },
+            {
+              "posizione": 9,
+              "titolo": "Octopus 5.0: la rivoluzione artificiale",
+              "autore": "Luigi Bonetti",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/bonetti.jpg",
+              "url": "https://www.youtube.com/watch?v=4OndHRUyQzg"
+            }
+          ]
+        },
+        {
+          "nome": "Carri di 2° Categoria",
+          "posizioni": [
+            {
+              "posizione": 1,
+              "titolo": "All you can eat",
+              "autore": "Matteo Raciti",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/raciti.jpg",
+              "url": "https://www.youtube.com/watch?v=PZKDg-3O9NA"
+            },
+            {
+              "posizione": 2,
+              "titolo": "Auguro a tutti un briciolo di follia. Alda Merini",
+              "autore": "Priscilla Borri",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/borri-e1707382043644.jpg",
+              "url": "https://www.youtube.com/watch?v=8-DUrs6H64g"
+            },
+            {
+              "posizione": 3,
+              "titolo": "L’ira di Kitsune!",
+              "autore": "Fabrizio e Valentina Galli",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/galli.jpg",
+              "url": "https://www.youtube.com/watch?v=8-DUrs6H64g"
+            },
+            {
+              "posizione": 4,
+              "titolo": "Magie di carnevale",
+              "autore": "Luciano Tomei",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/tomei.jpg",
+              "url": "https://www.youtube.com/watch?v=QWIK6oMkAUU"
+            }
+          ]
+        },
+        {
+          "nome": "Mascherate in gruppo",
+          "posizioni": [
+            {
+              "posizione": 1,
+              "titolo": "Insieme sotto lo stesso cielo",
+              "autore": "Silvano Bianchi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/bianchi.jpg"
+            },
+            {
+              "posizione": 2,
+              "titolo": "Camaleontici…l’abilità nel mutare!",
+              "autore": "Marzia Etna e Matteo Lamanuzzi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/etna-lamanuzzi.jpg"
+            },
+            {
+              "posizione": 3,
+              "titolo": "Il pranzo è servito. Finché c’è guerra c’è speranza",
+              "autore": "Edoardo Ceragioli",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/ceragioli.jpg"
+            },
+            {
+              "posizione": 4,
+              "titolo": "Ingresso libero a chi sogna",
+              "autore": "Vania Fornaciari e Roberto De Leo",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/de-leo-fornaciari.jpg"
+            },
+            {
+              "posizione": 5,
+              "titolo": "Lo schiaccianoci",
+              "autore": "Giacomo Marsili",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/marsili-1.jpg"
+            },
+            {
+              "posizione": 6,
+              "titolo": "Il volto sincero dell’umanità",
+              "autore": "Michelangelo Francesconi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/francesconi-2.jpg"
+            },
+            {
+              "posizione": 7,
+              "titolo": "P.A.C.E. – Popolo armato con entusiasmo",
+              "autore": "Stefano Di Giusto",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/di-giusto.jpg"
+            },
+            {
+              "posizione": 8,
+              "titolo": "In equilibrio sopra la follia",
+              "autore": "Giampiero Ghiselli e Maria Chiara Franceschini",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/ghiselli-1.jpg"
+            }
+          ]
+        },
+        {
+          "nome": "Maschere isolate",
+          "posizioni": [
+            {
+              "posizione": 1,
+              "titolo": "Ordinaria Follia",
+              "autore": "Andrea Giulio Ciaramitaro",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/ciaramitaro-1.jpg"
+            },
+            {
+              "posizione": 2,
+              "titolo": "Un mondo da salvare",
+              "autore": "Lorenzo Paoli",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/paoli-1.jpg"
+            },
+            {
+              "posizione": 3,
+              "titolo": "Il piatto piange",
+              "autore": "Alessandro Vanni",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/vanni-1.jpg"
+            },
+            {
+              "posizione": 4,
+              "titolo": "La melodia",
+              "autore": "Edoardo Spinetti",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/spinetti-1.jpg"
+            },
+            {
+              "posizione": 5,
+              "titolo": "Non è poi così blu la sua barba",
+              "autore": "Simona Francesconi",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/francesconi-3.jpg"
+            },
+            {
+              "posizione": 6,
+              "titolo": "Questione di punti di vista",
+              "autore": "Sara Culli",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/culli-1.jpg"
+            },
+            {
+              "posizione": 7,
+              "titolo": "Il pescatore di sogni",
+              "autore": "Raffaele Morvillo",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/morvillo-1.jpg"
+            },
+            {
+              "posizione": 8,
+              "titolo": "Generazione Atlante",
+              "autore": "Alessandro Mattiello",
+              "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/mattiello-1.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "anno": "1873",
+      "titolo": "Martedì Grasso in via Regia",
+      "paragrafi": [
+        "Con un manifesto spiritoso, rogato dal notaio Chiassone, inizia la storia del Carnevale di Viareggio. La giuria, composta dai signori Imparziale, Intendente e Buongusto, distribuirà alla migliore mascherata, dopo il Corso del Martedì Grasso, una immensa quantità di bottiglie di vino. Una sfilata in strada che fu subito accolta con entusiasmo dalla cittadinanza.",
+        "‘La Società del Carnevale’, manifesto del 1873 conservato presso l’Archivio di Stato di Lucca, Fondo Delegazioni Pubblica Sicurezza, filze 67-97, Viareggio 8.02.1873. Autorizzazione alla pubblicazione del 4.01.2023 Prot. 0000013-P"
+      ],
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/foto-1-1873-grande.webp"
+    },
+    {
+      "anno": "1905",
+      "titolo": "La sfilata arriva sui Viali a Mare",
+      "paragrafi": [
+        "Il Lungomare già impreziosito dalle strutture liberty in legno di negozi e stabilimenti balneari accoglie per la prima volta la sfilata del Carnevale."
+      ],
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/foto-2-1905-media.webp"
+    },
+    {
+      "anno": "1921",
+      "titolo": "La musica del Carnevale",
+      "paragrafi": [
+        "Icilio Sadun compone la prima canzone per il Carnevale, su parole di Lelio Maffei. “Il Carnevale a Viareggio“ diventerà poi l’inno della manifestazione. Inoltre, sul carro vincitore, “Le nozze di Tonin di Burio alla corte del Pinaccio“ di Giuseppe Giorgi (organizzatore Fernando Tofanelli), sale un gruppo di musicanti. Il carro diventa un teatro viaggiante.",
+        "In questo anno viene anche pubblicata la prima edizione della rivista Viareggio in Maschera che ancora oggi racconta ogni edizione del Carnevale."
+      ],
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/foto-4-1921-grande.webp"
+    },
+    {
+      "anno": "1923",
+      "titolo": "Il Pierrot prende vita",
+      "paragrafi": [
+        "Semplici ingranaggi creano movimenti che danno anima alla costruzione dedicata alla maschera di Pierrot. Un effetto sbalorditivo che entusiasmò il pubblico."
+      ],
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/foto-5-1923-piccola-e1731597749630.webp"
+    },
+    {
+      "anno": "1925",
+      "titolo": "La rivoluzione di carta",
+      "paragrafi": [
+        "L’artista Antonio D’Arliano perfeziona la tecnica della carta a calco per realizzare maschere più leggere e di grandi dimensioni. Guglielmo Lippi Francesconi, medico psichiatra e artista, firma il primo manifesto per il Carnevale."
+      ],
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/foto-6-1925-grande-e1731597852534.webp"
+    },
+    {
+      "anno": "1931",
+      "titolo": "Burlamacco e Ondina",
+      "paragrafi": [
+        "L’artista viareggino Uberto Bonetti disegna Burlamacco, pensandolo come ultima maschera della Commedia dell’Arte. Insieme ad Ondina, simbolo dell’estate, Burlamacco è protagonista del manifesto per il Carnevale del 1931."
+      ],
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/1931.webp"
+    },
+    {
+      "anno": "1946",
+      "titolo": "La rinascita dopo la guerra",
+      "paragrafi": [
+        "Dopo un’interruzione di 5 anni Viareggio torna ad organizzare la manifestazione. L’ultima edizione prima della seconda guerra mondiale è del 1940. Dalla distruzione rinasce la creatività. Nel 1948 verranno realizzati i capannoni in legno di via Cairoli in cui i maestri costruiscono i carri allegorici fino al 1960."
+      ],
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/foto-9-1946-media.webp"
+    },
+    {
+      "anno": "1954",
+      "titolo": "Il Carnevale in tv",
+      "paragrafi": [
+        "La prima diretta televisiva nazionale in esterna della RAI è dedicata al Corso Mascherato del Carnevale di Viareggio. La telecronaca del 1958 viene trasmessa in Eurovisione."
+      ],
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/foto-11-1955-media.webp"
+    },
+    {
+      "anno": "1960",
+      "titolo": "I grandi del mondo salgono sul carro",
+      "paragrafi": [
+        "La satira politica ha sempre fatto parte dei temi affrontati dal Carnevale: in “Carnevale al vertice“ Silvano Avanzini porta sul carro i leader mondiali dell’epoca: il Presidente degli Stati Uniti Dwight D. Eisenhower, il premier sovietico Nikita Krusciov, il Presidente della Repubblica francese Charles de Gaulle e il Primo Ministro inglese Harold Macmillan."
+      ],
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/foto-13-1960-grande-inquadra-il-carro.webp"
+    },
+    {
+      "anno": "1973",
+      "titolo": "I primi cento anni",
+      "paragrafi": [
+        "Il Carnevale di Viareggio compie un secolo e viene celebrato con un’edizione memorabile. “Guerra e pace” di Arnaldo Galli è il supercarro, fuori concorso, dedicato alla pace e simbolo della genialità creativa di tutti i Maestri del Carnevale."
+      ],
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/foto-16-1973-grande.webp"
+    },
+    {
+      "anno": "1984",
+      "titolo": "Carnevale portafortuna",
+      "paragrafi": [
+        "Nasce la Lotteria nazionale di Viareggio abbinata al concorso dei carri allegorici di prima categoria."
+      ],
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/foto-18-1984-piccola.webp"
+    },
+    {
+      "anno": "2001",
+      "titolo": "La Cittadella",
+      "paragrafi": [
+        "Il 19 giugno 1999 viene posata la prima pietra della Cittadella del Carnevale, progettata dall’architetto Francesco Tomassi, la cui costruzione termina il 26 settembre 2001."
+      ],
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/foto-20-media.webp"
+    },
+    {
+      "anno": "Oggi",
+      "paragrafi": [
+        "Oggi il Carnevale di Viareggio è un grande evento di arte, tradizione, spettacolo, cultura che affascina pubblico da tutto il mondo. Un mese intero di feste diurne e notturne, con sfilate di carri, feste rionali, veglioni e spettacoli."
+      ],
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/2023-Allegrucci-Jacopo-Una-storia-fantastica-carro-1°-Premio-5.webp"
+    }
+  ],
+  "partner": [
+    {
+      "categoria": "Partner istituzionali",
+      "nome": "Comune di Viareggio",
+      "url": "https://www.comune.viareggio.lu.it/",
+      "logoUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/11/77dd7136bb6d9d407b9c6246651f20ca.png"
+    },
+    {
+      "categoria": "Partner istituzionali",
+      "nome": "Regione Toscana",
+      "url": "https://www.regione.toscana.it/",
+      "logoUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/11/b04988b6f6ac7d25adad24edb0d87706.png"
+    },
+    {
+      "categoria": "Partner principali",
+      "nome": "Sebach",
+      "url": "https://www.sebach.it/profile/work/",
+      "logoUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/SEBACH.png"
+    },
+    {
+      "categoria": "Partner principali",
+      "nome": "m2o Official Radio partner",
+      "url": "https://www.m2o.it/",
+      "logoUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/01/m2o_logo_istituzionale_page-0001.jpg"
+    },
+    {
+      "categoria": "Partner principali",
+      "nome": "Conad Nord Ovest",
+      "url": "https://chisiamo.conad.it/cooperative/conad-nord-ovest",
+      "logoUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/Logo-Conad-Nord-Ovest.jpg"
+    },
+    {
+      "categoria": "Partner principali",
+      "nome": "Fondazione Cassa di Risparmio - Lucca",
+      "url": "https://www.fondazionecarilucca.it/",
+      "logoUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/fondazione-cassa-risparmio-lucca-1.png"
+    },
+    {
+      "categoria": "Partner principali",
+      "nome": "Kinder",
+      "url": "https://www.kinder.com/",
+      "logoUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/1200px-Logo_Kinder.svg_.png"
+    },
+    {
+      "categoria": "Partner principali",
+      "nome": "FarmaCity",
+      "logoUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2023/12/logo-FarmaCity-payoff-Viareggio-2020-CMYK-1.png"
+    }
+  ]
 }
