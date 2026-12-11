@@ -1,9 +1,24 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-11-17T10:00:36.5736684+01:00",
+  "aggiornatoIl": "2026-12-11T20:00:50.4635325+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
+    {
+      "id": "dirette-tv-via-libera-alla-procedura-per-cinque-corsi",
+      "titolo": "Dirette tv: via libera alla procedura per cinque Corsi",
+      "pubblicataIl": "2026-12-11T18:38:56+01:00",
+      "sommario": "Carnevale di Viareggio 2027, dirette tv: via libera alla procedura per cinque Corsi Mascherati",
+      "paragrafi": [
+        "La Fondazione Carnevale ha approvato all’unanimità la procedura per l’affidamento delle trasmissioni in diretta televisiva di cinque dei Corsi Mascherati del Carnevale di Viareggio 2027.",
+        "Il Corso del Martedì Grasso sarà trasmesso in esclusiva in diretta televisiva nazionale su Rai3.",
+        "Il documento è stato pensato per permettere a tutte le emittenti televisive di proporsi e rendere così accessibile lo spettacolo del Carnevale di Viareggio anche per le persone impossibilitate a partecipare dal vivo e al contempo garantire un ristoro economico alla Fondazione.",
+        "Le proposte da parte delle emittenti tv interessate dovranno pervenire entro le ore 10 del 29 dicembre 2026.",
+        "Sul sito del Carnevale di Viareggio tutti i dettagli e le informazioni per manifestare l’interesse."
+      ],
+      "url": "https://viareggio.ilcarnevale.com/news/dirette-tv-via-libera-alla-procedura-per-cinque-corsi/",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Dirette_tv_procedura_2027_copertina.png"
+    },
     {
       "id": "pedane-aggregative-ecco-i-bozzetti",
       "titolo": "Pedane aggregative, ecco i bozzetti",
@@ -179,26 +194,6 @@
       ],
       "url": "https://viareggio.ilcarnevale.com/news/estate-in-cittadella/",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-17-at-10.20.01.jpeg"
-    },
-    {
-      "id": "il-carnevale-di-viareggio-accende-lestate",
-      "titolo": "IL CARNEVALE DI VIAREGGIO ACCENDE L’ESTATE",
-      "pubblicataIl": "2026-07-15T12:09:44+02:00",
-      "sommario": "Mascherate, carri allegorici e la Notte dei Bozzetti: il programma degli eventi tra luglio e agosto",
-      "paragrafi": [
-        "Il Carnevale di Viareggio torna a far vivere la sua magia – questa estate – con tre appuntamenti a ingresso libero, tra la Pineta di Ponente e la Cittadella del Carnevale. Tre occasioni per il pubblico di tornare ad ammirare le grandi opere e gli artisti protagonisti della manifestazione.",
-        "25 LUGLIO I CARRI VINCITORI IN CITTADELLA",
-        "Si parte sabato 25 luglio, alla Cittadella del Carnevale, con il ritorno in scena dei carri allegorici che hanno conquistato il podio dell’ultima edizione: La gallina dalle uova d’oro di Alessandro Avanzini, I samurai del potere di Luigi Bonetti, il carro vincitore In bocca al lupo di Luca Bertozzi e il vincitore di seconda categoria Native American Return di Fabrizio e Valentina Galli.",
-        "Dalle ore 21, le grandi opere di cartapesta si animeranno con luci, movimenti e coreografie in uno spettacolo che coinvolgerà il pubblico nel cuore della sua fabbrica creativa del Carnevale.",
-        "Prima dello show, la serata si aprirà con giocolieri, musici, giochi e attrazioni per tutta la famiglia, e sarà animata dalla musica della Filarmonica Versilia, banda del Carnevale e dai Pedrasamba, che accompagneranno Burlamacco e Ondina nella piazza del Carnevale.",
-        "1 AGOSTO LE MASCHERATE NELLA PINETA DI PONENTE",
-        "Il secondo appuntamento è sabato 1 agosto, dalle ore 17, nella Pineta di Ponente, dove torneranno a sfilare le mascherate in gruppo e le maschere isolate dell’edizione 2026, lungo i viali Cadorna e Capponi. Ad accompagnarle, le bande musicali, le maschere ufficiali Burlamacco e Ondina e le maschere dei Rioni cittadini, per un pomeriggio di festa immerso nel verde, che riporterà l’atmosfera del Carnevale in uno dei luoghi iconici della città.",
-        "10 AGOSTO LA NOTTE DEI BOZZETTI 2027",
-        "Lunedì 10 agosto, come da tradizione, la Cittadella del Carnevale ospiterà la Notte dei Bozzetti, l’evento dedicato alla presentazione dei progetti delle opere che sfileranno al Carnevale di Viareggio 2027. Gli artisti della cartapesta saliranno sul palco per svelare al pubblico visioni e temi della prossima edizione, in uno spettacolo fatto di coreografie, costumi, musica e proiezioni.",
-        "Tutti gli eventi sono a ingresso libero. In occasione degli appuntamenti in Cittadella, il Museo del Carnevale resterà aperto al pubblico dalle ore 20 a mezzanotte."
-      ],
-      "url": "https://viareggio.ilcarnevale.com/news/il-carnevale-di-viareggio-accende-lestate/",
-      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/03/LA-NOTTE-DEI-BOZZETTI-3-rivista-2026-e1773657922712.jpg"
     }
   ],
   "opere": [
