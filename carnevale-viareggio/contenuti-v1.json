@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-11T20:00:50.4635325+01:00",
+  "aggiornatoIl": "2026-12-15T14:00:36.6238505+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -636,6 +636,14 @@
     }
   ],
   "eventi": [
+    {
+      "titolo": "Teatro dialettale",
+      "categoria": "Spettacolo",
+      "descrizione": "La Compagnia teatrale Burlamacco 81 presenta\n\nNiente Grilli per la testa\n\nSpettacolo di teatro dialettale, con la collaborazione del Lions Versilia Host\n\nTeatro Jenco – ore 21:15",
+      "inizio": "2027-01-28T21:15:00+01:00",
+      "luogo": "Teatro Jenco, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/01/Screenshot-2026-12-15-123716.png"
+    },
     {
       "titolo": "1° Corso Mascherato di Apertura",
       "categoria": "CorsoMascherato",
