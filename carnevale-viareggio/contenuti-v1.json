@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-15T14:00:36.6238505+01:00",
+  "aggiornatoIl": "2026-12-15T18:00:37.6910363+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -636,6 +636,14 @@
     }
   ],
   "eventi": [
+    {
+      "titolo": "Rione Campo D’Aviazione",
+      "categoria": "AttivitaPerBambini",
+      "descrizione": "Torneo di calcetto dei Rioni, dedicato a Egisto Olivi, il torneo di burraco, spazio alle associazioni locali e cena di beneficienza\n\nPiazza Giovanni Paolo XXIII a partire dalle ore 12:00",
+      "inizio": "2027-01-16T12:00:00+01:00",
+      "luogo": "Piazza Giovanni Paolo XXIII, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-174419.png"
+    },
     {
       "titolo": "Teatro dialettale",
       "categoria": "Spettacolo",
