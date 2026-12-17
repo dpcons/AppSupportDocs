@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-17T14:00:48.5704166+01:00",
+  "aggiornatoIl": "2026-12-17T18:00:49.9991634+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -725,6 +725,14 @@
       "inizio": "2027-02-04T19:00:00+01:00",
       "luogo": "piazza S. Antonio, via Garibaldi, piazza S. Maria e via Regia",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/10/WhatsApp-Image-2025-11-24-at-09.43.59-e1797436653957.jpeg"
+    },
+    {
+      "titolo": "Rione Varignano – Festa pomeridiana per bambini",
+      "categoria": "AttivitaPerBambini",
+      "descrizione": "Sfilata e festa in maschera dalle ore 14:30\n\nIngresso libero",
+      "inizio": "2027-02-05T14:30:00+01:00",
+      "luogo": "Piazza Donatori di sangue",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-164705.png"
     },
     {
       "titolo": "3° Corso Mascherato",
