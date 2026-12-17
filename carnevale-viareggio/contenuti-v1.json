@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-17T12:00:46.8092731+01:00",
+  "aggiornatoIl": "2026-12-17T14:00:48.5704166+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -717,6 +717,14 @@
       "inizio": "2027-02-04T17:00:00+01:00",
       "luogo": "Lungomare di Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/DSC01277.jpg"
+    },
+    {
+      "titolo": "Rione Carnevale Storico (Vecchia Viareggio e Croce Verde)",
+      "categoria": "FestaRionale",
+      "descrizione": "Musica, balli e cucina con i piatti tipici della tradizione rionale.\n\nIngresso libero",
+      "inizio": "2027-02-04T19:00:00+01:00",
+      "luogo": "piazza S. Antonio, via Garibaldi, piazza S. Maria e via Regia",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/10/WhatsApp-Image-2025-11-24-at-09.43.59-e1797436653957.jpeg"
     },
     {
       "titolo": "3° Corso Mascherato",
