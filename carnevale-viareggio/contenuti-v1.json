@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-16T18:00:45.9304718+01:00",
+  "aggiornatoIl": "2026-12-17T12:00:46.8092731+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -701,6 +701,14 @@
       "fine": "2027-02-03T19:00:00+01:00",
       "luogo": "Piazza S. Maria, Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/tavolo_bianco.png"
+    },
+    {
+      "titolo": "Rione Vecchia Viareggio – Festa pomeridiana per bambini",
+      "categoria": "AttivitaPerBambini",
+      "descrizione": "Sfilata in maschera dalle ore 10:00\n\ningresso libero",
+      "inizio": "2027-02-04T10:00:00+01:00",
+      "luogo": "piazza S. Antonio, via Garibaldi, piazza S. Maria e via Regia",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-161535.png"
     },
     {
       "titolo": "2° Corso Mascherato Notturno",
