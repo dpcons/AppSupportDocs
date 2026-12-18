@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-18T14:00:55.0172042+01:00",
+  "aggiornatoIl": "2026-12-18T18:00:57.7221853+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -774,6 +774,22 @@
       "inizio": "2027-02-10T14:30:00+01:00",
       "luogo": "Piazza dell'Amicizia, Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-124713.png"
+    },
+    {
+      "titolo": "Rione Centro – festa pomeridiana per bambini",
+      "categoria": "AttivitaPerBambini",
+      "descrizione": "Festa in maschera, cena rionale, musica live e apertura attività commerciali\n\nIngresso libero",
+      "inizio": "2027-02-11T16:00:00+01:00",
+      "luogo": "Via Battisti e Fratti, piazza Cavour",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-161354.png"
+    },
+    {
+      "titolo": "Rione Terminetto e Migliarina – Festa pomeridiana per bambini",
+      "categoria": "AttivitaPerBambini",
+      "descrizione": "Rione dei piccoli, a partire dalle ore 15:00\n\nIngresso libero",
+      "inizio": "2027-02-12T15:00:00+01:00",
+      "luogo": "Parco Circolo degli Amici della Migliarina",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-170224.png"
     },
     {
       "titolo": "5° Corso Mascherato",
