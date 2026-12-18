@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-17T18:00:49.9991634+01:00",
+  "aggiornatoIl": "2026-12-18T12:00:53.4043418+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -733,6 +733,23 @@
       "inizio": "2027-02-05T14:30:00+01:00",
       "luogo": "Piazza Donatori di sangue",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-164705.png"
+    },
+    {
+      "titolo": "Rione Darsena – SERALE",
+      "categoria": "FestaRionale",
+      "descrizione": "Musica, balli e cucina con i piatti tipici della tradizione del Rione\n\nIngresso libero",
+      "inizio": "2027-02-05T19:00:00+01:00",
+      "fine": "2027-02-09T19:00:00+01:00",
+      "luogo": "Via Coppino, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/CarnevalDarsena-Polpo.jpg"
+    },
+    {
+      "titolo": "Carnevalpolpettino – festa pomeridiana per bambini",
+      "categoria": "AttivitaPerBambini",
+      "descrizione": "Giochi musica e maschere in un pomeriggio dedicato ai più piccoli.\n\nIngresso libero",
+      "inizio": "2027-02-06T15:00:00+01:00",
+      "luogo": "Via Coppino, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/CarnevalDarsena-Polpo.jpg"
     },
     {
       "titolo": "3° Corso Mascherato",
