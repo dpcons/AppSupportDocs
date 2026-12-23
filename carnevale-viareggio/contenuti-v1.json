@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-22T18:00:58.8160849+01:00",
+  "aggiornatoIl": "2026-12-23T18:01:17.8785671+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -642,12 +642,54 @@
   ],
   "eventi": [
     {
+      "titolo": "21° FESTIVAL DEI RIONI",
+      "categoria": "Spettacolo",
+      "descrizione": "Concorso per la canzone ufficiale del Carnevale di Viareggio 2027\n\n1° Premio Egisto Olivi\n\nEsibizione dei bambini ore 16\n\nConcorso canoro ore 21",
+      "inizio": "2027-01-09T16:00:00+01:00",
+      "luogo": "Gran Teatro Giacomo Puccini, Auditorium Caruso, Torre del Lago Puccini",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-173413.png"
+    },
+    {
       "titolo": "Rione Campo D’Aviazione",
       "categoria": "AttivitaPerBambini",
-      "descrizione": "Torneo di calcetto dei Rioni, dedicato a Egisto Olivi, il torneo di burraco, spazio alle associazioni locali e cena di beneficienza\n\nPiazza Giovanni Paolo XXIII a partire dalle ore 12:00",
+      "descrizione": "Torneo di calcetto Mondialito dei Rioni, “Memorial Egisto Olivi”, Torneo di Burraco “Memorial Adriano Iacopetti”, spazio alle associazioni locali e cena di beneficienza\n\nPiazza Giovanni Paolo XXIII a partire dalle ore 12:00",
       "inizio": "2027-01-16T12:00:00+01:00",
       "luogo": "Piazza Giovanni Paolo XXIII, Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-174419.png"
+    },
+    {
+      "titolo": "Museo del Carnevale – Visita guidata",
+      "categoria": "AppuntamentoCulturale",
+      "descrizione": "Inclusa nel biglietto del Museo\n\ninfo e prenotazione: 342 9207959",
+      "inizio": "2027-01-17T16:00:00+01:00",
+      "luogo": "Cittadella del Carnevale di Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/03/DSC08538.jpg"
+    },
+    {
+      "titolo": "21° Festival di Burlamacco",
+      "categoria": "Spettacolo",
+      "descrizione": "Concorso canoro\n\nsemifinali 21 e 22 gennaio, finale sabato 23\n\nFestival di Burlamacco 2027",
+      "inizio": "2027-01-21T21:15:00+01:00",
+      "fine": "2027-01-23T21:15:00+01:00",
+      "luogo": "Teatro Jenco, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-173348.png"
+    },
+    {
+      "titolo": "Laboratorio di cartapesta",
+      "categoria": "AttivitaPerBambini",
+      "descrizione": "Attività dai 5 anni di età. Biglietto 5 euro\n\nInfo e prenotazione: 342 9207959",
+      "inizio": "2027-01-23T15:00:00+01:00",
+      "luogo": "Cittadella del Carnevale di Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/03/440572135_1012252710630614_5376850583896351540_n.jpg"
+    },
+    {
+      "titolo": "Cittadella in festa",
+      "categoria": "AttivitaPerBambini",
+      "descrizione": "Musica, attività e intrattenimento\n\nIngresso libero",
+      "inizio": "2027-01-24T15:00:00+01:00",
+      "fine": "2027-01-31T15:00:00+01:00",
+      "luogo": "Cittadella del Carnevale di Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-175845.png"
     },
     {
       "titolo": "Teatro dialettale",
@@ -797,6 +839,31 @@
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-170224.png"
     },
     {
+      "titolo": "Rione Marco Polo",
+      "categoria": "FestaRionale",
+      "descrizione": "Musica, balli e cucina con i piatti tipici della tradizione del Rione\n\nIngresso libero",
+      "inizio": "2027-02-12T19:00:00+01:00",
+      "fine": "2027-02-14T19:00:00+01:00",
+      "luogo": "Piazza e via Don Bosco, via Maroncelli e via Venezia",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163317.png"
+    },
+    {
+      "titolo": "Rione Marco Polo – Rione dei piccoli",
+      "categoria": "AttivitaPerBambini",
+      "descrizione": "Festa in maschera per bambini\n\nIngresso libero",
+      "inizio": "2027-02-13T09:00:00+01:00",
+      "luogo": "Piazza della chiesa di San Giovanni Bosco",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163317.png"
+    },
+    {
+      "titolo": "Rione Carneval Puccini – Carnevale dei piccoli",
+      "categoria": "AttivitaPerBambini",
+      "descrizione": "Festa pomeridiana in maschera presso il Foyer del Gran Teatro Giacomo Puccini\n\nIngresso libero\n\ninfo: carnevalpuccini.it",
+      "inizio": "2027-02-13T15:00:00+01:00",
+      "luogo": "Gran Teatro Giacomo Puccini (Foyer)",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-164633.png"
+    },
+    {
       "titolo": "5° Corso Mascherato",
       "categoria": "CorsoMascherato",
       "descrizione": "5° CORSO MASCHERATO\n\nI carri allegorici più grandi al mondo sfilano sui Viali a Mare di Viareggio – ore 15",
@@ -805,12 +872,54 @@
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/Carnevale-di-Viareggio_1-corso_01022026_Stefano-Dalle-Luche_STE_6815.jpg"
     },
     {
+      "titolo": "In cucina co’ caristi – Contest culinario",
+      "categoria": "FestaRionale",
+      "descrizione": "Organizzazione Rione Carnevale Storico",
+      "inizio": "2027-02-15T19:00:00+01:00",
+      "fine": "2027-02-18T19:00:00+01:00",
+      "luogo": "Piazza Santa Maria, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/tavolo_bianco.png"
+    },
+    {
+      "titolo": "Rione Centro – Festa pomeridiana per bambini",
+      "categoria": "AttivitaPerBambini",
+      "descrizione": "Festa in maschera per famiglie e piccoli con cena rionale e musica live",
+      "inizio": "2027-02-18T16:00:00+01:00",
+      "luogo": "Piazza Santa Maria, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-161354.png"
+    },
+    {
+      "titolo": "Rione Croce Verde",
+      "categoria": "FestaRionale",
+      "descrizione": "Musica, balli e cucina con i piatti tipici della tradizione del Rione",
+      "inizio": "2027-02-19T19:00:00+01:00",
+      "fine": "2027-02-20T19:00:00+01:00",
+      "luogo": "Vie Garibaldi e Regia, piazze Sant'Antonio e Santa Maria, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/Croce-Verde-Saetta-1.jpg"
+    },
+    {
       "titolo": "6° Corso Mascherato Notturno di Chiusura",
       "categoria": "CorsoMascherato",
       "descrizione": "6° CORSO MASCHERATO NOTTURNO DI CHIUSURA\n\nI carri allegorici più grandi al mondo sfilano sui Viali a Mare di Viareggio – dalle ore 16\n\nAl termine lettura dei verdetti della Giuria e\n\nSPETTACOLO PIROTECNICO",
       "inizio": "2027-02-20T16:00:00+01:00",
       "luogo": "Lungomare di Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/DSC09966.jpg"
+    },
+    {
+      "titolo": "Cerimonia di premiazione dei vincitori",
+      "categoria": "Spettacolo",
+      "descrizione": "Cerimonia di premiazione dei vincitori del Carnevale di Viareggio 2027\n\ningresso libero",
+      "inizio": "2027-02-21T16:00:00+01:00",
+      "luogo": "Piazza Mazzini, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-171503.png"
+    },
+    {
+      "titolo": "Cena veglione dei vincitori",
+      "categoria": "FestaRionale",
+      "descrizione": "A cura del Rione Carnevale Storico",
+      "inizio": "2027-02-21T19:00:00+01:00",
+      "luogo": "Piazza Santa Maria, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/10/vecchia-viareggio-1-e1798042912893.jpg"
     }
   ],
   "luoghi": [
