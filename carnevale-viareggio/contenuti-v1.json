@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-28T16:01:21.3807357+01:00",
+  "aggiornatoIl": "2026-12-28T18:01:27.8902238+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -659,6 +659,15 @@
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-173413.png"
     },
     {
+      "titolo": "2° COPPA CARNEVALE",
+      "categoria": "ManifestazioneSportiva",
+      "descrizione": "Trofeo nazionale di nuoto, Ragazzi e Unica",
+      "inizio": "2027-01-16T00:00:00+01:00",
+      "fine": "2027-01-17T23:59:59.9999999+01:00",
+      "luogo": "Piscina La Bastia, via M. Mastacchi N. 188, Livorno",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-28-161538.png"
+    },
+    {
       "titolo": "Rione Campo D’Aviazione",
       "categoria": "AttivitaPerBambini",
       "descrizione": "Torneo di calcetto Mondialito dei Rioni, “Memorial Egisto Olivi”, Torneo di Burraco “Memorial Adriano Iacopetti”, spazio alle associazioni locali e cena di beneficienza\n\nPiazza Giovanni Paolo XXIII a partire dalle ore 12:00",
@@ -687,8 +696,8 @@
       "titolo": "Laboratorio di cartapesta",
       "categoria": "AttivitaPerBambini",
       "descrizione": "Attività dai 5 anni di età. Biglietto 5 euro\n\nInfo e prenotazione: 342 9207959",
-      "inizio": "2027-01-23T15:00:00+01:00",
-      "fine": "2027-01-29T15:00:00+01:00",
+      "inizio": "2027-01-23T15:30:00+01:00",
+      "fine": "2027-02-19T15:30:00+01:00",
       "luogo": "Cittadella del Carnevale di Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/03/440572135_1012252710630614_5376850583896351540_n.jpg"
     },
@@ -700,6 +709,14 @@
       "fine": "2027-01-31T15:00:00+01:00",
       "luogo": "Cittadella del Carnevale di Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-175845.png"
+    },
+    {
+      "titolo": "Visita guidata al Museo del Carnevale",
+      "categoria": "AppuntamentoCulturale",
+      "descrizione": "Visita guidata al Museo del Carnevale inclusa nel biglietto del Museo\n\ninfo e prenotazione: 342 9207959",
+      "inizio": "2027-01-24T16:00:00+01:00",
+      "luogo": "Cittadella del Carnevale di Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/03/DSC08538.jpg"
     },
     {
       "titolo": "NIENTE GRILLI PER LA TESTA – spettacolo di teatro dialettale",
@@ -745,12 +762,29 @@
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/2027-Manifesto-opera-di-Beppe-Domenici.png"
     },
     {
+      "titolo": "CERIMONIA DI INAUGURAZIONE DEL CARNEVALE 2027",
+      "categoria": "Spettacolo",
+      "descrizione": "Spettacolo di apertura e alzabandiera",
+      "inizio": "2027-01-30T15:00:00+01:00",
+      "luogo": "Piazza Mazzini, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/DSC09542.jpg"
+    },
+    {
       "titolo": "1° Corso Mascherato di Apertura",
       "categoria": "CorsoMascherato",
       "descrizione": "Si inaugura il Carnevale 2027. Il tradizionale triplice colpo di cannone alle ore 16 dà il via alla prima sfilata dei carri allegorici più grandi al mondo sul Lungomare di Viareggio.\n\nDalle ore 15, prima dell’inizio della sfilata delle opere allegoriche, in piazza Mazzini, al centro del circuito della manifestazione, è in programma la Cerimonia di inaugurazione che culmina con l’alzabandiera.\n\nAl termine della sfilata dei carri è in programma il primo spettacolo pirotecnico che apre il mese del Carnevale.",
       "inizio": "2027-01-30T16:00:00+01:00",
       "luogo": "Lungomare di Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/DSC09542.jpg"
+    },
+    {
+      "titolo": "Apertura straordinaria Museo del Carnevale",
+      "categoria": "AppuntamentoCulturale",
+      "descrizione": "Orario 9:30 – 12:30 e 15:00 – 19:00\n\ninfo e prenotazioni: 342 9207959",
+      "inizio": "2027-01-31T09:30:00+01:00",
+      "fine": "2027-02-21T09:30:00+01:00",
+      "luogo": "Cittadella del Carnevale di Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-28-174805.png"
     },
     {
       "titolo": "40° Come un coriandolo",
