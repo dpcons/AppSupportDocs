@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-28T14:01:20.0011353+01:00",
+  "aggiornatoIl": "2026-12-28T16:01:21.3807357+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -734,6 +734,15 @@
       "fine": "2027-02-14T09:00:00+01:00",
       "luogo": "Cittadella del Carnevale di Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-28-130114.png"
+    },
+    {
+      "titolo": "Annullo filatelico postale",
+      "categoria": "AppuntamentoCulturale",
+      "descrizione": "Annullo filatelico figurato\n\nA cura del Circolo Filatelico Apuano",
+      "inizio": "2027-01-30T10:00:00+01:00",
+      "fine": "2027-02-20T10:00:00+01:00",
+      "luogo": "Palazzo delle Muse. Piazza Mazzini, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/2027-Manifesto-opera-di-Beppe-Domenici.png"
     },
     {
       "titolo": "1° Corso Mascherato di Apertura",
