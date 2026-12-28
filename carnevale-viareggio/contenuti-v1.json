@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-23T18:01:17.8785671+01:00",
+  "aggiornatoIl": "2026-12-28T14:01:20.0011353+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -642,6 +642,15 @@
   ],
   "eventi": [
     {
+      "titolo": "NIENTE GRILLI PER LA TESTA – spettacolo di teatro dialettale",
+      "categoria": "Spettacolo",
+      "descrizione": "La Compagnia teatrale Burlamacco 81 in collaborazione con Lions Versilia Host presenta:\n\nNiente Grilli per la testa\n\nSpettacolo teatrale\n\nTeatro Jenco, Viareggio",
+      "inizio": "2026-03-15T21:15:00+01:00",
+      "fine": "2027-01-29T21:15:00+01:00",
+      "luogo": "Teatro Jenco, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/01/Screenshot-2026-12-15-123716.png"
+    },
+    {
       "titolo": "21° FESTIVAL DEI RIONI",
       "categoria": "Spettacolo",
       "descrizione": "Concorso per la canzone ufficiale del Carnevale di Viareggio 2027\n\n1° Premio Egisto Olivi\n\nEsibizione dei bambini ore 16\n\nConcorso canoro ore 21",
@@ -679,6 +688,7 @@
       "categoria": "AttivitaPerBambini",
       "descrizione": "Attività dai 5 anni di età. Biglietto 5 euro\n\nInfo e prenotazione: 342 9207959",
       "inizio": "2027-01-23T15:00:00+01:00",
+      "fine": "2027-01-29T15:00:00+01:00",
       "luogo": "Cittadella del Carnevale di Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/03/440572135_1012252710630614_5376850583896351540_n.jpg"
     },
@@ -692,7 +702,7 @@
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-175845.png"
     },
     {
-      "titolo": "Teatro dialettale",
+      "titolo": "NIENTE GRILLI PER LA TESTA – spettacolo di teatro dialettale",
       "categoria": "Spettacolo",
       "descrizione": "La Compagnia teatrale Burlamacco 81 presenta\n\nNiente Grilli per la testa\n\nSpettacolo di teatro dialettale, con la collaborazione del Lions Versilia Host\n\nTeatro Jenco – ore 21:15",
       "inizio": "2027-01-28T21:15:00+01:00",
@@ -715,6 +725,15 @@
       "inizio": "2027-01-29T20:00:00+01:00",
       "luogo": "Costa dei Barbari, Viale Europa Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-162013.png"
+    },
+    {
+      "titolo": "Museo del Carnevale – apertura straordinaria",
+      "categoria": "AppuntamentoCulturale",
+      "descrizione": "Apertura straordinaria ore 9 – 13. Chiuso il pomeriggio.\n\nVisita guidata ore 10\n\nPer info e prenotazioni: 342 920 7959",
+      "inizio": "2027-01-30T09:00:00+01:00",
+      "fine": "2027-02-14T09:00:00+01:00",
+      "luogo": "Cittadella del Carnevale di Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-28-130114.png"
     },
     {
       "titolo": "1° Corso Mascherato di Apertura",
@@ -866,7 +885,7 @@
     {
       "titolo": "5° Corso Mascherato",
       "categoria": "CorsoMascherato",
-      "descrizione": "5° CORSO MASCHERATO\n\nI carri allegorici più grandi al mondo sfilano sui Viali a Mare di Viareggio – ore 15",
+      "descrizione": "5° CORSO MASCHERATO\n\nI carri allegorici più grandi al mondo sfilano sui Viali a Mare di Viareggio – ore 15\n\nA seguire: spettacolo pirotecnico in Piazza Mazzini",
       "inizio": "2027-02-14T15:00:00+01:00",
       "luogo": "Lungomare di Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/02/Carnevale-di-Viareggio_1-corso_01022026_Stefano-Dalle-Luche_STE_6815.jpg"
