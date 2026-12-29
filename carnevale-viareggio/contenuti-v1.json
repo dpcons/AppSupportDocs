@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-29T16:01:37.5883902+01:00",
+  "aggiornatoIl": "2026-12-29T18:01:38.3503871+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -899,6 +899,15 @@
       "inizio": "2027-02-06T10:00:00+01:00",
       "luogo": "Piazza Campioni, Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-155200-e1798556147310.png"
+    },
+    {
+      "titolo": "38° MOTORADUNO DI CARNEVALE",
+      "categoria": "Spettacolo",
+      "descrizione": "Ingresso libero\n\nInfo: motoperla.it",
+      "inizio": "2027-02-06T14:00:00+01:00",
+      "fine": "2027-02-07T14:00:00+01:00",
+      "luogo": "Piazza Maria Luisa, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-161857.png"
     },
     {
       "titolo": "Carnevalpolpettino – festa pomeridiana per bambini",
