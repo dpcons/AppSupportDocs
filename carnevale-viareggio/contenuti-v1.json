@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-29T14:01:33.8491265+01:00",
+  "aggiornatoIl": "2026-12-29T16:01:37.5883902+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -868,6 +868,14 @@
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/09/DSC00188.jpg"
     },
     {
+      "titolo": "“Quelle matte degne d’amore”",
+      "categoria": "AppuntamentoCulturale",
+      "descrizione": "Proiezione del documentario promosso dal Consiglio Regionale della Toscana in collaborazione con la Fondazione Mario Tobino, firmato da Simona Bellocci, prodotto da intoscana.it",
+      "inizio": "2027-02-05T18:00:00+01:00",
+      "luogo": "Cittadella del Carnevale di Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-120927.png"
+    },
+    {
       "titolo": "Rione Darsena – SERALE",
       "categoria": "FestaRionale",
       "descrizione": "Musica, balli e cucina con i piatti tipici della tradizione del Rione\n\nIngresso libero",
@@ -883,6 +891,14 @@
       "inizio": "2027-02-06T10:00:00+01:00",
       "luogo": "Circolo Il Fienile, Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-122007.png"
+    },
+    {
+      "titolo": "PASSEGGIATA ECLETTICO – LIBERTY",
+      "categoria": "AppuntamentoCulturale",
+      "descrizione": "Visita guidata a piedi alla scoperta dell’architettura eclettica e liberty di Viareggio. Durata 1 ora e 30 minuti.\n\nRitrovo al punto informazioni di Piazza Campioni.\n\nPrenotazione obbligatoria: info@associazionevilleversilia.com",
+      "inizio": "2027-02-06T10:00:00+01:00",
+      "luogo": "Piazza Campioni, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-155200-e1798556147310.png"
     },
     {
       "titolo": "Carnevalpolpettino – festa pomeridiana per bambini",
