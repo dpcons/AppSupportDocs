@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-29T12:01:30.838464+01:00",
+  "aggiornatoIl": "2026-12-29T14:01:33.8491265+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -860,6 +860,14 @@
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-164705.png"
     },
     {
+      "titolo": "Museo del Carnevale – visita in inglese",
+      "categoria": "AppuntamentoCulturale",
+      "descrizione": "Visita in lingua inglese del Museo del Carnevale.\n\ninfo e prenotazione: 342 9207959",
+      "inizio": "2027-02-05T15:30:00+01:00",
+      "luogo": "Cittadella del Carnevale di Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/09/DSC00188.jpg"
+    },
+    {
       "titolo": "Rione Darsena – SERALE",
       "categoria": "FestaRionale",
       "descrizione": "Musica, balli e cucina con i piatti tipici della tradizione del Rione\n\nIngresso libero",
@@ -867,6 +875,14 @@
       "fine": "2027-02-09T19:00:00+01:00",
       "luogo": "Via Coppino, Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/CarnevalDarsena-Polpo.jpg"
+    },
+    {
+      "titolo": "Carnevalphil – convegno",
+      "categoria": "AppuntamentoCulturale",
+      "descrizione": "Convegno su filatelia e numismatica\n\nAnnullo postale filatelico speciale dedicato al 40° della canzone “Come un coriandolo”\n\nIngresso libero\n\ninfo: filatelicopuccini.it",
+      "inizio": "2027-02-06T10:00:00+01:00",
+      "luogo": "Circolo Il Fienile, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-122007.png"
     },
     {
       "titolo": "Carnevalpolpettino – festa pomeridiana per bambini",
