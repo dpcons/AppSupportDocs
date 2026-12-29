@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-28T18:01:27.8902238+01:00",
+  "aggiornatoIl": "2026-12-29T12:01:30.838464+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -787,6 +787,14 @@
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-28-174805.png"
     },
     {
+      "titolo": "Tombola del menestrello e concerto di Carnevale Vocal’s Agape",
+      "categoria": "AttivitaPerBambini",
+      "descrizione": "Organizzazione Rione Varignano e Agape ODV",
+      "inizio": "2027-01-31T15:30:00+01:00",
+      "luogo": "Oratorio Chiesa della Resurrezione, Varignano, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-101827.png"
+    },
+    {
       "titolo": "40° Come un coriandolo",
       "categoria": "FestaRionale",
       "descrizione": "il Rione Carnevale storico presenta “40° Come un coriandolo”\n\nDalle ore 19, Piazza Santa Maria, Viareggio.\n\nIngresso libero",
@@ -818,6 +826,14 @@
       "inizio": "2027-02-04T10:00:00+01:00",
       "luogo": "piazza S. Antonio, via Garibaldi, piazza S. Maria e via Regia",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-161535.png"
+    },
+    {
+      "titolo": "Alla scoperta delle opere allegoriche di 1° Categoria del Carnevale 2027",
+      "categoria": "AppuntamentoCulturale",
+      "descrizione": "Visita guidata all’interno del circuito del Corso Mascherato. Durata 1 ora. Biglietto 7 euro, in aggiunta al biglietto di ingresso al Corso.\n\nGratis fino a 5 anni di età\n\nPrenotazione obbligatoria: 342 9207959\n\nRitrovo: Piazza Mazzini zona fontana",
+      "inizio": "2027-02-04T15:30:00+01:00",
+      "luogo": "Piazza Mazzini, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/2027-Manifesto-opera-di-Beppe-Domenici.png"
     },
     {
       "titolo": "2° Corso Mascherato Notturno",
