@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-29T18:01:38.3503871+01:00",
+  "aggiornatoIl": "2026-12-30T12:01:52.8899073+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -872,6 +872,7 @@
       "categoria": "AppuntamentoCulturale",
       "descrizione": "Proiezione del documentario promosso dal Consiglio Regionale della Toscana in collaborazione con la Fondazione Mario Tobino, firmato da Simona Bellocci, prodotto da intoscana.it",
       "inizio": "2027-02-05T18:00:00+01:00",
+      "fine": "2027-02-12T18:00:00+01:00",
       "luogo": "Cittadella del Carnevale di Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-120927.png"
     },
@@ -882,7 +883,25 @@
       "inizio": "2027-02-05T19:00:00+01:00",
       "fine": "2027-02-09T19:00:00+01:00",
       "luogo": "Via Coppino, Viareggio",
-      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/CarnevalDarsena-Polpo.jpg"
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-110840.png"
+    },
+    {
+      "titolo": "COPPA VERSILIA",
+      "categoria": "ManifestazioneSportiva",
+      "descrizione": "Torneo internazionale di calcio Under 11 con 32 squadre da 6 nazioni. Fino al 7 febbraio",
+      "inizio": "2027-02-06T00:00:00+01:00",
+      "fine": "2027-02-07T23:59:59.9999999+01:00",
+      "luogo": "Centro Sportivo Martini, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-105415.png"
+    },
+    {
+      "titolo": "25° CARNIVAL CUP DI HOCKEY",
+      "categoria": "ManifestazioneSportiva",
+      "descrizione": "25° Carnival Cup di hockey su prato indoor riservata ai ragazzi dai 10 ai 14 anni",
+      "inizio": "2027-02-06T08:30:00+01:00",
+      "fine": "2027-02-07T08:30:00+01:00",
+      "luogo": "Pardini Center, Lido di Camaiore",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-112138.png"
     },
     {
       "titolo": "Carnevalphil – convegno",
@@ -910,12 +929,44 @@
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-161857.png"
     },
     {
+      "titolo": "4° FARMACITY BURLAWALK",
+      "categoria": "AttivitaPerBambini",
+      "descrizione": "La passeggiata più allegra del Carnevale: 5 km tra musica, coriandoli e maschere, per grandi e piccini\n\ninfo e iscrizioni: burlawalk.it",
+      "inizio": "2027-02-06T15:00:00+01:00",
+      "luogo": "Via Coppino, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-113549.png"
+    },
+    {
       "titolo": "Carnevalpolpettino – festa pomeridiana per bambini",
       "categoria": "AttivitaPerBambini",
       "descrizione": "Giochi musica e maschere in un pomeriggio dedicato ai più piccoli.\n\nIngresso libero",
       "inizio": "2027-02-06T15:00:00+01:00",
       "luogo": "Via Coppino, Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/CarnevalDarsena-Polpo.jpg"
+    },
+    {
+      "titolo": "2° COPPA CARNEVALE",
+      "categoria": "ManifestazioneSportiva",
+      "descrizione": "gara interregionale di nuoto, Esordienti A e B",
+      "inizio": "2027-02-06T15:30:00+01:00",
+      "luogo": "Piscina La Bastia, via M. Mastacchi N. 188, Livorno",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-110327.png"
+    },
+    {
+      "titolo": "2° COPPA CARNEVALE",
+      "categoria": "ManifestazioneSportiva",
+      "descrizione": "Gara interregionale di nuoto, esordienti A e B",
+      "inizio": "2027-02-07T09:30:00+01:00",
+      "luogo": "Piscina La Bastia, via M. Mastacchi N. 188, Livorno",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-110327.png"
+    },
+    {
+      "titolo": "Alla scoperta delle Opere Allegoriche di 1° Categoria del Carnevale 2027",
+      "categoria": "AppuntamentoCulturale",
+      "descrizione": "Visita guidata all’interno del circuito del Corso Mascherato. Durata 1 ora. Biglietto 7 euro, in aggiunta al biglietto di ingresso al Corso.\n\nGratis fino a 5 anni di età\n\nPrenotazione obbligatoria: 342 9207959\n\nRitrovo in Piazza Mazzini zona fontana",
+      "inizio": "2027-02-07T14:00:00+01:00",
+      "fine": "2027-02-14T14:00:00+01:00",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/Carnevale-di-Viareggio_1-corso_01022026_Stefano-Dalle-Luche_STE_7027.jpg"
     },
     {
       "titolo": "3° Corso Mascherato",
@@ -948,6 +999,23 @@
       "inizio": "2027-02-11T16:00:00+01:00",
       "luogo": "Via Battisti e Fratti, piazza Cavour",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-161354.png"
+    },
+    {
+      "titolo": "La Corrida di Carnevale – 2° Memorial Andrea Paci",
+      "categoria": "Spettacolo",
+      "descrizione": "Dilettanti allo sbaraglio\n\nConcorso gratuito aperto a persone di tutte le età.\n\nDalle 20:00 cena di beneficenza, il ricavato verrà totalmente devoluto all’Associazione “Incredibile Andrea Paci”\n\nInfo e prenotazioni: 328 4677098",
+      "inizio": "2027-02-11T21:00:00+01:00",
+      "luogo": "Hotel Bella Riviera, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-114445.png"
+    },
+    {
+      "titolo": "“Come un coriandolo” 40 anni",
+      "categoria": "Spettacolo",
+      "descrizione": "La Libroteca Circolante festeggia i 40 anni della canzone con l’autore Gianluca Cucchiar e la famiglia Olivi. Serata benefica. Fino al 13 febbraio",
+      "inizio": "2027-02-11T21:15:00+01:00",
+      "fine": "2027-02-13T21:15:00+01:00",
+      "luogo": "Teatro Jenco, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-114925.png"
     },
     {
       "titolo": "Rione Terminetto e Migliarina – Festa pomeridiana per bambini",
@@ -1015,6 +1083,14 @@
       "fine": "2027-02-20T19:00:00+01:00",
       "luogo": "Vie Garibaldi e Regia, piazze Sant'Antonio e Santa Maria, Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/Croce-Verde-Saetta-1.jpg"
+    },
+    {
+      "titolo": "Alla scoperta delle Opere Allegoriche di 1° Categoria del Carnevale 2027",
+      "categoria": "AppuntamentoCulturale",
+      "descrizione": "Visita guidata all’interno del circuito del Corso Mascherato. Durata 1 ora.\n\nBiglietto 7 euro, in aggiunta al biglietto di ingresso al Corso.\n\nGratis fino a 5 anni di età.\n\nPrenotazione obbligatoria: 342 9207959\n\nRitrovo in Piazza Mazzini zona Fontana",
+      "inizio": "2027-02-20T15:00:00+01:00",
+      "luogo": "Piazza Mazzini, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/02/Carnevale-di-Viareggio_1-corso_01022026_Stefano-Dalle-Luche_STE_7027.jpg"
     },
     {
       "titolo": "6° Corso Mascherato Notturno di Chiusura",
