@@ -1,7 +1,7 @@
 {
   "versione": 1,
   "edizione": "2027",
-  "aggiornatoIl": "2026-12-30T12:01:52.8899073+01:00",
+  "aggiornatoIl": "2026-12-30T14:01:59.9955607+01:00",
   "fonte": "https://viareggio.ilcarnevale.com/",
   "notizie": [
     {
@@ -1043,6 +1043,15 @@
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163317.png"
     },
     {
+      "titolo": "PASSEGGIATA ECLETTICO LIBERTY",
+      "categoria": "AppuntamentoCulturale",
+      "descrizione": "Visita guidata a piedi alla scoperta dell’architettura eclettica e liberty di Viareggio.\n\nDurata 1 ora e 30 minuti.\n\nRitrovo al Punto Informazioni di piazza Campioni, Viareggio\n\nPrenotazione obbligatoria: info@associazionevilleversilia.com",
+      "inizio": "2027-02-13T10:00:00+01:00",
+      "fine": "2027-02-21T10:00:00+01:00",
+      "luogo": "Piazza Campioni, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-155200-e1798556147310.png"
+    },
+    {
       "titolo": "Rione Carneval Puccini – Carnevale dei piccoli",
       "categoria": "AttivitaPerBambini",
       "descrizione": "Festa pomeridiana in maschera presso il Foyer del Gran Teatro Giacomo Puccini\n\nIngresso libero\n\ninfo: carnevalpuccini.it",
@@ -1085,6 +1094,14 @@
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/01/Croce-Verde-Saetta-1.jpg"
     },
     {
+      "titolo": "Apertura straordinaria Museo del Carnevale",
+      "categoria": "AppuntamentoCulturale",
+      "descrizione": "Museo aperto in orario 9.00 – 13.00\n\nVisita guidata ore 10.00 e in lingua inglese ore 10.30.\n\nChiuso il pomeriggio.\n\ninfo e prenotazioni: 342 9207959",
+      "inizio": "2027-02-20T09:00:00+01:00",
+      "luogo": "Cittadella del Carnevale di Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2024/11/P1130174.jpg"
+    },
+    {
       "titolo": "Alla scoperta delle Opere Allegoriche di 1° Categoria del Carnevale 2027",
       "categoria": "AppuntamentoCulturale",
       "descrizione": "Visita guidata all’interno del circuito del Corso Mascherato. Durata 1 ora.\n\nBiglietto 7 euro, in aggiunta al biglietto di ingresso al Corso.\n\nGratis fino a 5 anni di età.\n\nPrenotazione obbligatoria: 342 9207959\n\nRitrovo in Piazza Mazzini zona Fontana",
@@ -1115,6 +1132,33 @@
       "inizio": "2027-02-21T19:00:00+01:00",
       "luogo": "Piazza Santa Maria, Viareggio",
       "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2025/10/vecchia-viareggio-1-e1798042912893.jpg"
+    },
+    {
+      "titolo": "VIAREGGIO CUP",
+      "categoria": "ManifestazioneSportiva",
+      "descrizione": "World Football Tournament. Fino al 6 marzo\n\nInfo: viareggiocup.com",
+      "inizio": "2027-02-22T12:00:00+01:00",
+      "fine": "2027-03-06T12:00:00+01:00",
+      "luogo": "Stadio dei Pini, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-124452.png"
+    },
+    {
+      "titolo": "“Il Politeama? Ahù tartana…!” – teatro dialettale",
+      "categoria": "Spettacolo",
+      "descrizione": "La compagnia Cantiere Teatro presenta “Il Politeama? Ahù tartana…!”\n\nSpettacolo di teatro dialettale. Fino al 27 febbraio.\n\nGli incasssi saranno devoluti alle associazioni di volontariato Agape e L’Uovo di Colombo",
+      "inizio": "2027-02-25T21:15:00+01:00",
+      "fine": "2027-02-27T21:15:00+01:00",
+      "luogo": "Teatro Jenco, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-124942.png"
+    },
+    {
+      "titolo": "“Miracolo a Viareggio” – teatro dialettale",
+      "categoria": "Spettacolo",
+      "descrizione": "La compagnia teatrale “Viareggio un’anima” presenta “MIRACOLO A VIAREGGIO” – spettacolo di teatro dialettale.\n\nFino al 5 Marzo",
+      "inizio": "2027-03-03T21:15:00+01:00",
+      "fine": "2027-03-05T21:15:00+01:00",
+      "luogo": "Teatro Jenco, Viareggio",
+      "immagineUrl": "https://viareggio.ilcarnevale.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-125521.png"
     }
   ],
   "luoghi": [
